@@ -4,7 +4,7 @@
 
 |Slno|questions such as|answers|objectives|functions|constraint|
 |----|-----------------|-------|----------|---------|----------|
-|01|what kind of walking bot?|waling bot must be like an insect or an animal|yes|--|--|
+|01|what kind of walking bot?|walking bot must be like an insect or an animal|yes|--|--|
 |02|what must be its walking mechanism?|it must have left and right side walking and swinging motion|yes|--|--|
 |03|how many kinds of insect and animal walks are needed?|6-8 different types of walking bot|yes|--|--|
 |04|for what application you want this walking bot|for biology lab so that students can understand about different walks of animals and insects|yes|--|--|
