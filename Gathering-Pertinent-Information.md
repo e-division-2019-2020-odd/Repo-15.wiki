@@ -12,5 +12,5 @@
 ##  2.DESIGN OF SIX-LEGGED WALKING INSECT BOT
  Our design is inspired by the creature rather than an attempt to copy it, since that is not always possible or desirable 
  with current technology. Although the locomotion of animals, including many insects, is superior to current bots, we use a 
- different design for our legged robot than that found in nature
-    ### 
+ different design for our legged robot than that found in nature.
+    
