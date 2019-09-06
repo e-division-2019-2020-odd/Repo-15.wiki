@@ -152,5 +152,5 @@ Online market places:
 4.Robokart
 
 ## 8. Calculate cost estimation
-|---|----|----|
-|slno|partrs|cost|
+|slno|part|cost|
+|---|----|---|
