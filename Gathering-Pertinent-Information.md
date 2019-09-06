@@ -157,7 +157,7 @@ Online market places:
 |1|Gear MOTORS|950|
 |2|DC Motors|350|
 |3|Rod|100|
-4.Shaft
-5.Couplings
-6.terminal blocks
-7.Robot Frame Screws & Bolts
+|4|Shaft|200|
+|5|Couplings|300|
+|6|terminal blocks|450|
+|7|Robot Frame Screws & Bolts|1000|
