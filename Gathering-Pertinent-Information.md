@@ -75,7 +75,25 @@ The user can control the speed and the direction of the robot. In this guide, yo
 He Arduino microcontroller is the brain of this handmade DIY hexapod robot built by the Instructables user Deividmaxx. The mechanical spider is cheap and has only 2 degrees of freedom. In the tutorial, the designer explains how to build the insect based on the Arduino microcontroller and Sg90 servo motors.
 
 # 4.The reffered websites are as follows
+1.https://www.google.com/search?q=walking+spider+bot&oq=walking+spider+bot&aqs=chrome..69i57.5965j0j7&sourceid=chrome&ie=UTF-8
 
+2.https://www.instructables.com/
+
+3.https://www.instructables.com/id/Insect-Bot-mini/
+
+4.http://www.robotpark.com/academy/make-simple-walking-insect-robot/
+
+5.https://www.youtube.com/watch?v=Vu_9TIeIRfQ
+
+6.https://nevonprojects.com/six-legged-spider-bot-using-klann-mechanism
+
+7.http://www.ijmlc.org/vol5/490-A42.pdf
+
+8.https://www.amazon.com/robot-spider/s?k=robot+spider
+
+9.https://www.flipkart.com/books/outdoors-nature/animals/insects-spiders/pr?sid=buk%2C2l4%2Cphw%2Crc5&page=1
+
+10.https://www.dfrobot.com/product-1217.html
 
 
 
