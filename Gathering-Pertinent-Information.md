@@ -132,7 +132,7 @@ b.Based on survey there was another problem of cost effeciency we can over come 
 ### 05.double sided tape
 ### 06.black electric tap
 ![](https://ytimg.googleusercontent.com/vi/hO9pCjlSmso/mqdefault.jpg)
-## 7.7.Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+## 7.Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 Local market places :
 
 1.Eleckzone : Near KLE Technological University, Vidyanagar, Hubli
