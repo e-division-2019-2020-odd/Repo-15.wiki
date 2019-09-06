@@ -74,7 +74,7 @@ The user can control the speed and the direction of the robot. In this guide, yo
 
 He Arduino microcontroller is the brain of this handmade DIY hexapod robot built by the Instructables user Deividmaxx. The mechanical spider is cheap and has only 2 degrees of freedom. In the tutorial, the designer explains how to build the insect based on the Arduino microcontroller and Sg90 servo motors.
 
-# 5.The reffered websites are as follows
+# 4.The reffered websites are as follows
 
 
 
