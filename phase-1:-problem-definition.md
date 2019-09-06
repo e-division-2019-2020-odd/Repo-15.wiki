@@ -2,7 +2,7 @@
 # 2.CLIENTS;
 # 3.USERS;
 
-|Slno|questions such as|answers|objectives|functions|constraint|
+|Sl.no|Questions such as|Answers|Objectives|Functions|Constraint|
 |----|-----------------|-------|----------|---------|----------|
 |01|what kind of walking bot?|walking bot must be like an insect or an animal|yes|--|--|
 |02|what must be its walking mechanism?|it must have left and right side walking and swinging motion|yes|--|--|
@@ -20,7 +20,7 @@
                 OBTAIN THE INFORMATION THROUGH BASIC SURVEY AND CUSTOMER INTERACTION AND ARRIVE AT REQUIREMENTS
 
 
-|sl no|observation and from lit survey|requirements|
+|sl.no|Observation and from lit survey|Requirements|
 |-----|-------------------------------|------------|
 |01|based on survey there are possibilities that after the long use of walking bot the battery may die|there must be good usage of battery long lasting|
 |02|based on the cost of competing products in the market|3000 rs-4000 rs|
@@ -31,7 +31,7 @@
                  1.1 IDENTIFY CLIENT'S OBJECTIVES
 ###  STEP 1:PREPARE A LIST OF DESIGN OBJECTIVES
 
-|sl no|objectives|
+|sl.no|Objectives|
 |-----|----------|
 |01|walking bot must be cheap/low cost|
 |02|walking bot must be safe to use|
@@ -44,22 +44,22 @@
 ### PRIORITY AMONG VARIOUS OBJECTIVES IS SET THROUGH A TECHNIQUE CALLED PAIR WISE COMPARISON CHART(PCC)
 
 
-|objectives|affordable|safety|size|materials|score|
+|Objectives|Affordable|Safety|Size|Materials|Score|
 |----------|----------|------|----|---------|-----|
-|affordable|*|0|1|1|2|
-|safety|1|*|1|1|3|
-|size|0|0|*|1|1|
-|materials|0|0|1|*|1|
+|Affordable|*|0|1|1|2|
+|Safety|1|*|1|1|3|
+|Size|0|0|*|1|1|
+|Materials|0|0|1|*|1|
 ### RANK THE OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE AND THE LIST IS
-### 1.safety
-### 2.affordable
-### 3.size
-### 4.materials
+### 1.Safety
+### 2.Affordable
+### 3.Size
+### 4.Materials
 
 BASED ON THE INFORMATION GATHERED THROUGH INTERACTION WITH CLIENTS,INITIAL SURVEY AND COMPLETING PHASE 1.1 THE PROBLEM DEFINITION IS FORMULATED AS BELOW
  # PROBLEM DEFINITION VERSION 1.1
         
-                         design for walking bot must be safe and affordable
+                         Design for walking bot must be safe and affordable
 
 # 1.3 IDENTIFY CONSTRAINTS
   ## 1.weight must be 1000 grams
@@ -67,10 +67,10 @@ BASED ON THE INFORMATION GATHERED THROUGH INTERACTION WITH CLIENTS,INITIAL SURVE
 ##   3.material must be durable and rough
 
 # PROBLEM DEFINITION 1.2
- design for walking bot must be safe,affordable and cost must be around 3000 rs and light weight material must be used of mass around 1000 grams ,not be delicate and must be durable
+ Design for walking bot must be safe,affordable and cost must be around 3000 rs and light weight material must be used of mass around 1000 grams ,not be delicate and must be durable
 
 # 1.4 ESTABLISH FUNCTIONS
-##  1.entertainment like music
+##  1.Entertainment like music
 ##  2.learning 
 ##  3.interactive and attractive for children's
 # PROBLEM DEFINITION 1.3
