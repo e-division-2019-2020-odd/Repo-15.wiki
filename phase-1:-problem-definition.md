@@ -8,9 +8,9 @@
 |02|what must be its walking mechanism?|it must have left and right side walking and swinging motion|yes|--|--|
 |03|how many kinds of insect and animal walks are needed?|6-8 different types of walking bot|yes|--|--|
 |04|for what application you want this walking bot|for biology lab so that students can understand about different walks of animals and insects|yes|--|--|
-|05|what about its interaction between with children's ,automatic or unautomatic?|it must be interactive and control able by children's|--|yes|--|
+|05|what about its interaction between with children's ,automatic or semiautomatic?|it must be interactive and control able by children|--|yes|--|
 |06|what about its size?|it must be small as much as possible|--|--|yes|
-|07|what age groups of children's will use this?|10-11 years age of children's|yes|--|--|
+|07|what age groups of children will use this?|10-11 years age of children|yes|--|--|
 |08|it must only walk or any other entertainment is needed?|yes,it can have mechanism of songs|--|yes|--|
 |09|what shape and material can be used?|the shape must be like an insect and the material must not be delicate|--|--|yes|
 |10|what learning is excepted for children's?|diversity of organisms and function of bones locomotion|--|yes|--|
