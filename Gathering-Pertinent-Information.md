@@ -154,3 +154,11 @@ Online market places:
 ## 8. Calculate cost estimation
 |slno|part|cost|
 |---|----|---|
+
+|1|Gear MOTORS|950|
+02.DC Motors
+03.Rod
+04.Shaft
+05.Couplings
+06.terminal blocks
+07.Robot Frame Screws & Bolts
