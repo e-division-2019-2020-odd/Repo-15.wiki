@@ -1,22 +1,56 @@
-### NEED STATEMENT
+#   NEED STATEMENT
+for upcoming event in KLETECH there is a need for a walking bot which can explain diversity in organism and there walking mechanism and even for entertainment purpose.
  
-  
-
-###  1.INTRODUCTION
+#  INTRODUCTION
  In this study,we design a six-legged walking insect robot whose structure is based on the biomechanics of the spider 
  .the walking bot is driven by two stepper motor.A six-bar Watt's chain forms the kinematic chain for the legs, and is 
  actuated by a cam mechanism and transmission bar. Springs mounted on the legs mimic important muscle characteristics. The 
  motion mechanisms are governed by a PLC controller.
 
-###   2.DESIGN OF SIX-LEGGED WALKING INSECT BOT
+###  DESIGN OF SIX-LEGGED WALKING INSECT BOT
  Our design is inspired by the creature rather than an attempt to copy it, since that is not always possible or desirable 
  with current technology. Although the locomotion of animals, including many insects, is superior to current bots, we use a different design for our legged robot than that found in nature
 
-###  2.1 Design of the leg mechanism For legged robots,
- 2 DOF is the minimum required to move a leg forward by lifting and swinging.
+###  Design of the leg mechanism For legged robots,
+  DOF is the minimum required to move a leg forward by lifting and swinging.
 We chose a six-bar mechanism because of its superior force-transmission angle and bigger oscillating angle in comparison with other types such as the four-bar mechanism.
 
-###  ###  DIY PROJECTS
+
+# 1.WHAT KIND OF INFORMATION SOURCES TO BE SEARCHED?
+## YOUTUBE VIDEOES
+https://youtu.be/CH-Glqny2QE
+
+
+“A spider has the ability to modulate the speed at which it extends and contracts its joints to carefully time which limbs are moving forward or backward at any moment,” Nemiroski said. “But in our case, the joints’ motion is binary due to the simplicity of our valving system. Either you switch the valve to the pressure source to inflate the balloon in the joint, and thus extend the limb, or you switch the valve to atmosphere to deflate the joint and thus retract the limb. So in the case of the eight-legged robot, we had to develop our own gait compatible with the binary motion of our joints. I’m sure it’s not a brand-new gait, but we could not duplicate precisely how a spider moves for this robot.”
+
+## IMAGE1.1:DIY 18DOF Aluminium Hexapod Spider Six 3DOF Legs Robot Kit with 32CH Controller;![](https://robu.in/wp-content/uploads/2017/07/robu-1-1.jpg)
+This is 18DOF Aluminium Hexapod Spider Six 3DOF Legs Robot Frame with Servos. The Arduino Hexapod Robot has a more natural-looking, more articulate leg and body design.
+
+The three DOF (degree of freedom) leg design means this robot can walk in any direction. The robot has been designed to use 18 TowerPro MG955 servos with maximum torque of 13kg for the legs.
+
+In addition, you will need Electronics and Batteries. This is quite possibly the nicest looking, best performing, commercially available hexapod out there.
+The body of this hexapod is made up of aluminium alloy which is blasting process.
+
+## IMAGE1.2:Six Legged Spider Bot using Klann Mechanism;
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQqCeODc90ez74tOVEtaAgabJYSDCd5wH5Bko4GNAClQSgl_I_)
+
+It is outstanding that creatures can go over a rough terrain at speeds which are remarkably higher than practically possible with wheeled vehicles. Indeed, even an individual, by getting down on each of the four legs if necessary, can travel or climb over terrain which is inaccessible for a wheeled or followed vehicle. It is therefore of immense enthusiasm to realize what machines for land locomotion can do if they are intended to imitate nature. Legged robots can be utilized for space missions on extraterrestrial planets and in risky places, for example, within an atomic reactor, giving autonomous legged robots a great potential. Low power consumption and weight are further advantages of walking robots, so it is important to use the minimum number of actuators. In this context, the goal for this project is to fabricate a six legged robot which will stroll using Klann mechanism.
+The kinematics of this robot will allow it to move on different terrain at different speeds. It has six links per leg 180 degrees of crank rotation per stride. The linkage consists of the frame, crank, two pivoted rockers, and two couplers all connected by pivot joints. The kinematics of robots structure enables it to convert the rotating motion of the crank into the movement of foot similar to that of creature strolling. The most important benefit of this mechanism is that, it does not require microprocessor, controller and other actuator mechanisms. By copying to the physical structure of legged animals, it may be possible to improve the performance of the mobile robots.
+## IMAGE1.3:project paper:design and analysis of walking bot
+![](https://extrudesign.com/wp-content/uploads/2018/05/WALKING-MECHANISM-extrudesign.com-017.gif)
+too and fro mechanism of spider is explained to understand about walking mechanism of spider
+
+# 2.WHAT ARE THE EXISTING SOLUTIONS FOR PROBLEMS
+## IMAGE2.1;SIMPLE INSECT BOT
+![](https://i.ytimg.com/vi/Vu_9TIeIRfQ/maxresdefault.jpg)
+Based on need statement we got to know about the problem faced by children's while operating the bot,the children's below the age of 10-11 years face difficulty,based on image 1 we can design the bot as possible of simple operating system
+## IMAGE2.2:![](http://www.ez-robot.com/Shop/Images/Products/30.jpg)
+SIX is a hexapod robot that inspires teaching and empowers learning. Teach your students about technology while integrating interdisciplinary learning outcomes. SIX offers scalable capabilities that grow with students as they learn to code with complex technologies such as object tracking, speech recognition, artificial intelligence (AI) and machine learning. With twelve joints for custom positioning, students can design their own movements, positions, and even multi-legged dances! Students can program navigation commands for real-world robotic applications. SIX encourages lifelong learning and inspires creativity.
+
+
+
+
+# 3. DIY PROJECTS
 
 ## 1.Halloween Hex
 
@@ -40,5 +74,42 @@ The user can control the speed and the direction of the robot. In this guide, yo
 
 He Arduino microcontroller is the brain of this handmade DIY hexapod robot built by the Instructables user Deividmaxx. The mechanical spider is cheap and has only 2 degrees of freedom. In the tutorial, the designer explains how to build the insect based on the Arduino microcontroller and Sg90 servo motors.
 
-The reffered websites are as follows
-1.https://www.intorobotics.com/11-stunning-diy-hexapod-robots/
+# 5.The reffered websites are as follows
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 5.as per the lit survey the information collected are recent one of 2018-19
+
+# 6.WHAT DIRECT SOLUTIONS ARE AVAILABLE FOR THE NEED STATEMENTS GIVEN FOR YOU?LIST ALL THOSE SOLUTIONS WITH IMAGES AND BRIEF DESCRIPTION WITH PROPER CITATION
+
+a.on need statement we had got to know the problem of size that can be minimized by using simple materials and using  KLANN MECHANISM.It is outstanding that creatures can go over a rough terrain at speeds which are remarkably higher than practically possible with wheeled vehicles. Indeed, even an individual, by getting down on each of the four legs if necessary, can travel or climb over terrain which is inaccessible for a wheeled or followed vehicle. It is therefore of immense enthusiasm to realize what machines for land locomotion can do if they are intended to imitate nature. Legged robots can be utilized for space missions on extraterrestrial planets and in risky places, for example, within an atomic reactor, giving autonomous legged robots a great potential. Low power consumption and weight are further advantages of walking robots, so it is important to use the minimum number of actuators. In this context, the goal for this project is to fabricate a six legged robot which will stroll using Klann mechanism.
+The kinematics of this robot will allow it to move on different terrain at different speeds. It has six links per leg 180 degrees of crank rotation per stride. The linkage consists of the frame, crank, two pivoted rockers, and two couplers all connected by pivot joints. The kinematics of robots structure enables it to convert the rotating motion of the crank into the movement of foot similar to that of creature strolling. The most important benefit of this mechanism is that, it does not require microprocessor, controller and other actuator mechanisms.![](https://images-na.ssl-images-amazon.com/images/I/61ciR9QAHIL._SX425_.jpg)
+## materials used
+### Parts-
+### 01.Gear MOTORS
+### 02.DC Motors
+### 03.Rod 
+### 04.Shaft 
+### 05.Couplings 
+### 06.terminal blocks
+### 07.Robot Frame Screws & Bolts 
+
+
+b.Based on survey there was another problem of cost effeciency we can over come by using less price materials and high effeciency products by just using 
+### 01.pop sticks
+### 02.drinking straws
+### 03.bolts ,nuts ,lock nuts
+### 04.wire
+### 05.double sided tape
+### 06.black electric tap
+![](https://ytimg.googleusercontent.com/vi/hO9pCjlSmso/mqdefault.jpg)
