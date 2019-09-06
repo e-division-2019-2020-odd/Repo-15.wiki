@@ -155,9 +155,7 @@ Online market places:
 |slno|part|cost|
 |---|----|---|
 |1|Gear MOTORS|950|
-|---|-----|----|
 |2|DC Motors|350|
-|---|----|---|
 |3|Rod|100|
 4.Shaft
 5.Couplings
