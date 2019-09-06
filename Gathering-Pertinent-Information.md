@@ -52,13 +52,13 @@ SIX is a hexapod robot that inspires teaching and empowers learning. Teach your 
 
 # 3. DIY PROJECTS
 
-## 1.Halloween Hex
+## 3.1.Halloween Hex
 
 ![](https://www.intorobotics.com/wp-content/uploads/2015/01/5969261421858428779_opt.jpg)
 
 Halloween, scary, spider robot. It is the perfect recipe to scare or entertain the neighbor children on Halloween night. The designer Duane Degn built the ‘Dracula’ platform with common components purchased from eBay while servos are from HobbyKing and a controller from Parallax Propeller. The Parallax controller can control all 22 servos.
 
-## 2.Mini Hexapod
+## 3.2.Mini Hexapod
 
 ![](https://www.intorobotics.com/wp-content/uploads/2015/01/Hexapod121220a.jpg)
 
@@ -66,7 +66,7 @@ Halloween, scary, spider robot. It is the perfect recipe to scare or entertain t
 Using HXT900 servos and a lot of ideas, the same engineer Duane Degn build another cheap, simple hexapod robot controllable with a Q4 remote control made expressly for controlling hexapods.
 The user can control the speed and the direction of the robot. In this guide, you find the details how to build the platform.
 
-## 3.Hexdrake
+## 3.3.Hexdrake
 
 ![](https://www.intorobotics.com/wp-content/uploads/2015/01/FVZ4UPWHTB0WJD2_opt.jpg)
 
@@ -74,7 +74,7 @@ The user can control the speed and the direction of the robot. In this guide, yo
 
 He Arduino microcontroller is the brain of this handmade DIY hexapod robot built by the Instructables user Deividmaxx. The mechanical spider is cheap and has only 2 degrees of freedom. In the tutorial, the designer explains how to build the insect based on the Arduino microcontroller and Sg90 servo motors.
 
-# 4.The reffered websites are as follows
+#4.The reffered websites are as follows
 1.https://www.google.com/search?q=walking+spider+bot&oq=walking+spider+bot&aqs=chrome..69i57.5965j0j7&sourceid=chrome&ie=UTF-8
 
 2.https://www.instructables.com/
