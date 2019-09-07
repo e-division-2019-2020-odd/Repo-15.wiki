@@ -97,6 +97,13 @@ He Arduino microcontroller is the brain of this handmade DIY hexapod robot built
 10.https://www.dfrobot.com/product-1217.html
 
 
+4.WHAT ARE THE COMPONENTS AND SUB COMPONENT DO YOU FELL ARE NEEDED FOR YOUR PROJECT ?LIST OUT EACH OF THE COMPONENTS WITH DETAILS HAVE FOUND OUT
+TABLE 4.1:INFORMATION COLLECTED BY VARIOUS SOURCE
+
+
+|SLNO|COMPONENTS/PARTS USED|MECHANISM/PRINCIPLE IDENDIFIED|LINKS|
+|----|---------------------|------------------------------|-----|
+
 
 
 
