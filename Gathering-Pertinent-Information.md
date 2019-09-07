@@ -75,7 +75,8 @@ The user can control the speed and the direction of the robot. In this guide, yo
 
 He Arduino microcontroller is the brain of this handmade DIY hexapod robot built by the Instructables user Deividmaxx. The mechanical spider is cheap and has only 2 degrees of freedom. In the tutorial, the designer explains how to build the insect based on the Arduino microcontroller and Sg90 servo motors.
 
- #4.The reffered websites are as follows
+## 4.The reffered websites are as follows
+
 1.https://www.google.com/search?q=walking+spider+bot&oq=walking+spider+bot&aqs=chrome..69i57.5965j0j7&sourceid=chrome&ie=UTF-8
 
 2.https://www.instructables.com/
@@ -97,14 +98,18 @@ He Arduino microcontroller is the brain of this handmade DIY hexapod robot built
 10.https://www.dfrobot.com/product-1217.html
 
 
-4.WHAT ARE THE COMPONENTS AND SUB COMPONENT DO YOU FELL ARE NEEDED FOR YOUR PROJECT ?LIST OUT EACH OF THE COMPONENTS WITH DETAILS HAVE FOUND OUT
-TABLE 4.1:INFORMATION COLLECTED BY VARIOUS SOURCE
+# 4.WHAT ARE THE COMPONENTS AND SUB COMPONENT DO YOU FELL ARE NEEDED FOR YOUR PROJECT ?LIST OUT EACH OF THE COMPONENTS WITH DETAILS HAVE FOUND OUT
+## TABLE 4.1:INFORMATION COLLECTED BY VARIOUS SOURCE
 
 
 |SLNO|COMPONENTS/PARTS USED|MECHANISM/PRINCIPLE IDENDIFIED|LINKS|
 |----|---------------------|------------------------------|-----|
-
-
+|01|2 mm of iron wire|for 1 front leg,2 back legs,1 right leg,2 middle legs for walking mechanism|https://www.instructables.com/
+|02| Acrylic or cardboard| For base of walking bot|https://www.youtube.com/watch?v=Sd|
+|03| Plastic geared DC motor (RPM-100)| For  locomotion| https://www.youtube.com/watch?v=h9|
+|04|screw and bolts|for tightning for legs|https://www.youtube.com/watch?v=Vu_9TIeIRfQ|
+|05|drinking straw|can be used to make legs|https://nevonprojects.com/six-legged-spider-bot-using-klann-mechanism|
+|06|18 DOF aluminium|for degree of freedom of walking|![](https://robu.in/wp-content/uploads/2017/07/robu-1-1.jpg)|
 
 
 
@@ -168,3 +173,47 @@ Online market places:
 |5|Couplings|300|
 |6|terminal blocks|450|
 |7|Robot Frame Screws & Bolts|1000|
+
+# ARTICLES RELATED
+
+01.https://pdfs.semanticscholar.org/742d/7ae0508933e4e79ef454359ba27e4fd56b00.pdf
+
+Design and prototype of a six-legged
+walking insect robot
+Servet Soyguder and Hasan Alli
+Mechanical Engineering Department, Firat University, Elazig, Turkey n recent years, numerous studies on legged robots have been reported (Delcomyn and Nelson, 2000; Huang and Nonami,2003; Ohnishi, 2004a, b; Quinn et al., 2001; Siegwart and
+Nourbakhsh, 2004). Scientists and engineers have taken an interest in constructing legged robots with biologically-based designs (Quinn et al., 2001). The main advantage of leggedrobots is their ability to access places impossible forwheeled robots.By copying to the physical structure of legged animals, itmay be possible to improve the performance of mobile robots.To provide more stable and faster walking, scientists andengineers can implement the relevant biological conceptsin their design.
+
+# PUBLICATIONS
+
+01.Servet Soyguder (Mechanical Engineering Department, Firat University, Elazig, Turkey)
+Hasan Alli (Mechanical Engineering Department, Firat University, Elazig, Turkey)
+Industrial Robot= 
+
+
+##  Design and prototype of a six‐legged walking insect robot
+
+
+02.Published in: 2017 19th International Conference on Solid-State Sensors, Actuators and Microsystems (TRANSDUCERS)=
+
+
+##  demonstrated the remote walking control of a live beetle 
+
+
+
+# REFERENCES
+
+
+ 01.https://www.instructables.com/id/Arduino-Drum-Man/
+ 
+ 02.https://www.instructables.com/id/How-to-make-a-RockBand-Guitar-playing-Robot/
+  
+ 03.https://arduino.stackexchange.com/questions/12228/beginner-arduino-project-drumming-robot 
+
+ 04.https://www.freetronics.com.au/blogs/news/6597687-make-your-own-arduino-controlled-robotic-drum-kit#.XFHIlB7hWDY
+ 
+ 05.https://forum.arduino.cc/index.php?topic=404505.0 
+
+                    **************************************************************************************
+
+
