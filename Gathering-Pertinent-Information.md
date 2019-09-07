@@ -21,7 +21,7 @@ We chose a six-bar mechanism because of its superior force-transmission angle an
 https://youtu.be/CH-Glqny2QE
 
 
-“A spider has the ability to modulate the speed at which it extends and contracts its joints to carefully time which limbs are moving forward or backward at any moment,” Nemiroski said. “But in our case, the joints’ motion is binary due to the simplicity of our valving system. Either you switch the valve to the pressure source to inflate the balloon in the joint, and thus extend the limb, or you switch the valve to atmosphere to deflate the joint and thus retract the limb. So in the case of the eight-legged robot, we had to develop our own gait compatible with the binary motion of our joints. I’m sure it’s not a brand-new gait, but we could not duplicate precisely how a spider moves for this robot.”
+“A spider has the ability to modulate the speed at which it extends and contracts its joints to carefully time which limbs are moving forward or backward at any moment,” Nemiroski said. “But in our case, the joints’ motion is binary due to the simplicity of our valving system. Either you switch the valve to the pressure source to inflate a balloon in the joint, and thus extend the limb, or you switch the valve to atmosphere to deflate the joint and thus retract the limb. So in the case of the eight-legged robot, we had to develop our own gait compatible with the binary motion of our joints. I’m sure it’s not a brand-new gait, but we could not duplicate precisely how a spider moves for this robot.”
 
 ## IMAGE1.1:DIY 18DOF Aluminium Hexapod Spider Six 3DOF Legs Robot Kit with 32CH Controller;![](https://robu.in/wp-content/uploads/2017/07/robu-1-1.jpg)
 This is 18DOF Aluminium Hexapod Spider Six 3DOF Legs Robot Frame with Servos. The Arduino Hexapod Robot has a more natural-looking, more articulate leg and body design.
@@ -182,7 +182,7 @@ Design and prototype of a six-legged
 walking insect robot
 Servet Soyguder and Hasan Alli
 Mechanical Engineering Department, Firat University, Elazig, Turkey n recent years, numerous studies on legged robots have been reported (Delcomyn and Nelson, 2000; Huang and Nonami,2003; Ohnishi, 2004a, b; Quinn et al., 2001; Siegwart and
-Nourbakhsh, 2004). Scientists and engineers have taken an interest in constructing legged robots with biologically-based designs (Quinn et al., 2001). The main advantage of leggedrobots is their ability to access places impossible forwheeled robots.By copying to the physical structure of legged animals, itmay be possible to improve the performance of mobile robots.To provide more stable and faster walking, scientists andengineers can implement the relevant biological conceptsin their design.
+Nourbakhsh, 2004). Scientists and engineers have taken an interest in constructing six legged robots with biologically-based designs (Quinn et al., 2001). The main advantage of leggedrobots is their ability to access places impossible forwheeled robots.By copying to the physical structure of legged animals, itmay be possible to improve the performance of mobile robots.To provide more stable and faster walking, scientists andengineers can implement the relevant biological conceptsin their design.
 
 # PUBLICATIONS
 
