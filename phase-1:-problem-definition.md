@@ -4,8 +4,8 @@
 
 |Sl.no|Questions such as|Answers|Objectives|Functions|Constraint|
 |----|-----------------|-------|----------|---------|----------|
-|01|what kind of walking bot?|walking bot must be like an insect or an animal|yes|--|--|
-|02|what must be its walking mechanism?|it must have left and right side walking and swinging motion|yes|--|--|
+|01|What kind of bot it should be?|It's a walking bot, based on the mechanism of the six-legged spider.|yes|--|--|
+|02|How should be its walking mechanism?|it must have left and right side walking and swinging motion|yes|--|--|
 |03|how many kinds of insect and animal walks are needed?|6-8 different types of walking bot|yes|--|--|
 |04|for what application you want this walking bot|for biology lab so that students can understand about different walks of animals and insects|yes|--|--|
 |05|what about its interaction between with children's, automatic or semiautomatic?|it must be interactive and control able by children|--|yes|--|
