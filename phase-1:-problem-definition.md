@@ -1,6 +1,6 @@
-# 1.DESIGNERS:HASHIM,JAY,SAMEER,BHAGYA
+# 1.DESIGNERS:HASHIM,JAY,SAMEE,BHAGYA
 # 2.CLIENT;
-# 3.USERS;
+# 3.USERS;College And Students
 
 |Sl.no|Questions such as|Answers|Objectives|Functions|Constraint|
 |----|-----------------|-------|----------|---------|----------|
@@ -8,11 +8,11 @@
 |02|what must be its walking mechanism?|it must have left and right side walking and swinging motion|yes|--|--|
 |03|how many kinds of insect and animal walks are needed?|6-8 different types of walking bot|yes|--|--|
 |04|for what application you want this walking bot|for biology lab so that students can understand about different walks of animals and insects|yes|--|--|
-|05|what about its interaction between with children's , automatic or semiautomatic?|it must be interactive and control able by children|--|yes|--|
+|05|what about its interaction between with children's, automatic or semiautomatic?|it must be interactive and control able by children|--|yes|--|
 |06|what about its size?|it must be small as much as possible|--|--|yes|
 |07|what age groups of children will use this?|10-11 years age of children|yes|--|--|
 |08|it must only walk or any other entertainment is needed?|yes, it can have a mechanism of songs|--|yes|--|
-|09|what shape and material can be used?|the shape must be like an insect and the material must not be delicate|--|--|yes|
+|09|what shape and material can be used?|the the shape must be like an insect and the material must not be delicate|--|--|yes|
 |10|what learning is excepted for children's?|diversity of organisms and function of bones locomotion|--|yes|--|
 |11|how much it must cost?| around 3000 rs|yes|--|--|
 
@@ -56,7 +56,7 @@
 ### 3.Size
 ### 4.Materials
 
-BASED ON THE INFORMATION GATHERED THROUGH INTERACTION WITH CLIENTS,INITIAL SURVEY AND COMPLETING PHASE 1.1 THE PROBLEM DEFINITION IS FORMULATED AS BELOW
+BASED ON THE INFORMATION GATHERED THROUGH INTERACTION WITH CLIENTS, INITIAL SURVEY AND COMPLETING PHASE 1.1 THE PROBLEM DEFINITION IS FORMULATED AS BELOW
  # PROBLEM DEFINITION VERSION 1.1
         
                          Design for walking bot must be safe and affordable
