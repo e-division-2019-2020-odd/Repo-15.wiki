@@ -1,5 +1,5 @@
-# 1.DESIGN
-# 2.CLIENTS;
+# 1.DESIGNERS:HASHIM,JAY,SAMEER,BHAGYA
+# 2.CLIENT;
 # 3.USERS;
 
 |Sl.no|Questions such as|Answers|Objectives|Functions|Constraint|
