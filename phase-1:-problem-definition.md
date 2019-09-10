@@ -65,7 +65,7 @@
 BASED ON THE INFORMATION GATHERED THROUGH INTERACTION WITH CLIENTS, INITIAL SURVEY AND COMPLETING PHASE 1.1 THE PROBLEM DEFINITION IS FORMULATED AS BELOW
  # PROBLEM DEFINITION VERSION 1.1
         
-                         Design for walking bot must be safe and it must have high battery power (time of usage)
+Design for walking bot must be safe and it must have high battery power (time of usage)
 # 1.3 IDENTIFY CONSTRAINTS
   ## 1.Small size and easy to handle.
 ##   2.It should have easy maintenance.
