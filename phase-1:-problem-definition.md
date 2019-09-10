@@ -14,8 +14,8 @@
 |08|What about it’s safety?|Yes,it should detect obstacles in front of him.|—-|Yes|--|
 |09|What will be your budget on this robot?|Around 3000.|Yes|—-|--|
 |10|What material can be used?|The material should not be delicate.|--|--|yes|
-|10||--|yes|--|
-|11|yes|--|--|
+|11|What about it’s maintenance?|It should be easily maintained.|--|yes|--|
+
 
                     
                 OBTAIN THE INFORMATION THROUGH BASIC SURVEY AND CUSTOMER INTERACTION AND ARRIVE AT REQUIREMENTS
