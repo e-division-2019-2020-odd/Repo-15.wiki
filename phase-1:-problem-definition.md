@@ -11,58 +11,56 @@
 |05|what about its mode of power?|It should use an battery.|Yes|--|--|
 |06|And what about it’s time of usage?|About two or three hours.|Yes|—-|—-|
 |07|What about it’s weight?|It should be within 2kg.|Yes|--|—-|
-|08|What about it’s safety?|Yes,it must be safe as it is used by children's|—-|Yes|--|
+|08|What about it’s safety?|Yes,it must be safe to use, as it is used by children's|—-|Yes|--|
 |09|What will be your budget on this robot?|Around 3000.|Yes|—-|--|
 |10|What material can be used?|The material should not be delicate.|--|--|yes|
 |11|What about it’s maintenance?|It should be easily maintained.|--|--|yes|
-|12|Do you want the walking bot  to sense the obstacles|yes it must sense the obstacles|--|yes|--|
-|13|DO you want the walking bot to jump and climb|yes it can climb jump|--|yes|--|
-|14|what learning can be accepted by children's|they can learn the walking mechanism of spider|--|yes|--|
+|12|Do you want the walking bot  to sense the obstacles|Yes it must sense the obstacles.|--|yes|--|
+|13|Do you want the walking bot to climb?|Yes, it should climb.|--|yes|--|
 
+OBTAIN THE INFORMATION THROUGH BASIC SURVEY AND CUSTOMER INTERACTION AND ARRIVE AT REQUIREMENTS
 
-                    
-                OBTAIN THE INFORMATION THROUGH BASIC SURVEY AND CUSTOMER INTERACTION AND ARRIVE AT REQUIREMENTS
-
-
-|sl.no|Observation and from lit survey|Requirements|
+|Sl.no|Observation and from lit survey|Requirements|
 |-----|-------------------------------|------------|
-|01|Based on survey there are possibilities that after the long use of walking bot the battery may die|there must be good usage of battery long lasting|
-|02|Based on the cost of competing products in the market|3000 rs-4000 rs|
-|03|Noise produced can be high while the operation of walking bot|it must be smooth and noise free|
-|04|The children's under the age of 10-11 years will not have knowledge of operating the systems like walking bot|the operating system must be simple as much as possible|
-|05|The walking bot may be harmful if it has large size|the size must be small, easy to handle|
+|01|After long usage the battery may die.|There must long lasting battery.|
+|02|The product should be affordable.|Within 3000.|
+|03|Weight of the bot should be less than 2kg|The machines used should be light weighted.|
+|04|The bot is used by children’s|It should be easy to use.|
+|05|The bot should be easy to carry|It should as small as possible.|
 
-                 1.1 IDENTIFY CLIENT'S OBJECTIVES
+
+1.1 IDENTIFY CLIENT'S OBJECTIVES
+
 ###  STEP 1: PREPARE A LIST OF DESIGN OBJECTIVES
 
-|sl.no|Objectives|
+|Sl.no|Objectives|
 |-----|----------|
-|01|Walking bot must have the battery usage upto 3 hours.|
+|01|The bot should have a mechanism of six-legged spider.|
 |02|Mode of battery should be from battery.|
 |03|The weight of walking bot can be around 2 kg.|
 |04|Budget of walking bot can be around 3000rs.|
 |05|Size of walking bot should be small so that it can fit to biology lab.| 
 
-
-                 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
+1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
 ### PRIORITY AMONG VARIOUS OBJECTIVES IS SET THROUGH A TECHNIQUE CALLED PAIR WISE COMPARISON CHART(PCC)
-
 
 |Objectives|Affordable|Safety|time of usage|weight|Score|
 |----------|----------|------|----|---------|-----|
-|affordable|*|0|0|0|0|
-|safety|1|*|1|1|3|
-|time of usage|1|0|*|1|2|
-|weight|0|0|1|*|1|
+|affordable|*|0|1|0|1|
+|safety|0|*|0|0|0|
+|time of usage|1|1|*|1|3|
+|weight|1|1|0|*|2|
 
 
 ### RANK THE OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE AND THE LIST IS
-### 1.Safety.
-### 2.Time of usage.
-### 3.Weight.
-### 4.Affordable.
+
+### 1.Time of usage
+### 2.Weight
+### 3.Affordable
+### 4.Safety
 
 BASED ON THE INFORMATION GATHERED THROUGH INTERACTION WITH CLIENTS, INITIAL SURVEY AND COMPLETING PHASE 1.1 THE PROBLEM DEFINITION IS FORMULATED AS BELOW
+
  # PROBLEM DEFINITION VERSION 1.1
         
 Design for walking bot must be safe and it must have high battery power (time of usage)
