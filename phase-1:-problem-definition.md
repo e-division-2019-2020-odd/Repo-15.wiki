@@ -79,7 +79,7 @@ BASED ON THE INFORMATION GATHERED THROUGH INTERACTION WITH CLIENTS, INITIAL SURV
 ##  2.The walking bot should be designed in such a way that children's can understand the walking mechanism and diversity of spider.
 ##  3.The spider should jump climb.
 # PROBLEM DEFINITION 1.3
- Design for walking bot must be safe and must have high battery power(time of usage) and should be small in size so that we can easily handle ,easy maintenance should be available,materials used in bot should not be delicate as it is prefered for children's in lab and the walking bot should walk in all 4 directions,the walking bot should be in such a way that by watching that children's can understand the walking mechanism,the spider should climb and jump.
+Design for walking bot must be safe and must have high battery power(time of usage) and should be small in size so that we can easily handle ,easy maintenance should be available,materials used in bot should not be delicate as it is prefered for children's in lab and the walking bot should walk in all 4 directions,the walking bot should be in such a way that by watching that children's can understand the walking mechanism,the spider should climb and jump.
 
                                     ----------------------------------------------------
 
