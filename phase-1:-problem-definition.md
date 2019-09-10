@@ -6,12 +6,13 @@
 |----|-----------------|-------|----------|---------|----------|
 |01|What kind of bot it should be?|It's a walking bot, based on the mechanism of the six-legged spider.|Yes|--|--|
 |02|How should be its walking mechanism?|The bot should be able to move in all four directions, and it should be capable of climbing.|Yes|Yes|--|
-|03|What should be the size of that walking bot?|It should be easy to carry.|yes|--|--|
-|04|for what application you want this walking bot|for biology lab so that students can understand about different walks of animals and insects|yes|--|--|
-|05|what about its interaction between with children's, automatic or semiautomatic?|it must be interactive and control able by children|--|yes|--|
-|06|what about its size?|it must be small as much as possible|--|--|yes|
-|07|what age groups of children will use this?|10-11 years age of children|yes|--|--|
-|08|it must only walk or any other entertainment is needed?|yes, it can have a mechanism of songs|--|yes|--|
+|03|What should be the size of that walking bot?|It should be easy to carry.|Yes|--|--|
+|04|For what application you want this walking bot|To use in lab so that students can understand it’s features.|Yes|--|--|
+|05|what about its mode of power?|It should use an battery.|Yes|--|--|
+|06|And what about it’s time of usage?|About two or three hours.|Yes|—-|—-|
+|07|What about it’s weight?|It should be within 2kg.|Yes|--|—-|
+|08|What about it’s safety?|Yes,it should detect obstacles in front of him.|—-|Yes|--|
+|08|||--|yes|--|
 |09|what shape and material can be used?|the the shape must be like an insect and the material must not be delicate|--|--|yes|
 |10|what learning is excepted for children's?|diversity of organisms and function of bones locomotion|--|yes|--|
 |11|how much it must cost?| around 3000 rs|yes|--|--|
