@@ -7,15 +7,15 @@
 |01|What kind of bot it should be?|It's a walking bot, based on the mechanism of the six-legged spider.|Yes|--|--|
 |02|How should be its walking mechanism?|The bot should be able to move in all four directions, and it should be capable of climbing.|Yes|Yes|--|
 |03|What should be the size of that walking bot?|It should be easy to carry.|Yes|--|--|
-|04|For what application you want this walking bot|To use in lab so that students can understand it’s features.|Yes|--|--|
+|04|For what application you want this walking bot|To use in lab so that students can understand it’s features and mechanisms.|Yes|--|--|
 |05|what about its mode of power?|It should use an battery.|Yes|--|--|
 |06|And what about it’s time of usage?|About two or three hours.|Yes|—-|—-|
 |07|What about it’s weight?|It should be within 2kg.|Yes|--|—-|
 |08|What about it’s safety?|Yes,it should detect obstacles in front of him.|—-|Yes|--|
-|08|||--|yes|--|
-|09|what shape and material can be used?|the the shape must be like an insect and the material must not be delicate|--|--|yes|
-|10|what learning is excepted for children's?|diversity of organisms and function of bones locomotion|--|yes|--|
-|11|how much it must cost?| around 3000 rs|yes|--|--|
+|09|What will be your budget on this robot?|Around 3000.|Yes|—-|--|
+|10|What material can be used?|The material should not be delicate.|--|--|yes|
+|10||--|yes|--|
+|11|yes|--|--|
 
                     
                 OBTAIN THE INFORMATION THROUGH BASIC SURVEY AND CUSTOMER INTERACTION AND ARRIVE AT REQUIREMENTS
@@ -78,7 +78,6 @@ BASED ON THE INFORMATION GATHERED THROUGH INTERACTION WITH CLIENTS, INITIAL SURV
   design for walking must be safe, affordable and cost must be around 3000 rs and lightweight material must be used of mass around 1000 grams, not be delicate and must be durable, design an attractive and interactive walking bot for children's that can provide a platform for biological diversity for study of bones as well as locomotion system of insects and animals
 
                                     ----------------------------------------------------
-
 
 
 
