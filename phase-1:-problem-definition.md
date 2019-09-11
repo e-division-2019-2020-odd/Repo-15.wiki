@@ -36,20 +36,20 @@ OBTAIN THE INFORMATION THROUGH BASIC SURVEY AND CUSTOMER INTERACTION AND ARRIVE 
 |Sl.no|Objectives|
 |-----|----------|
 |01|The bot should have a mechanism of six-legged spider.|
-|02|Mode of battery should be from battery.|
-|03|The weight of walking bot can be around 2000grams.|
+|02|Mode of power should be from battery.|
+|03|The weight of walking bot can be around 2kg.|
 |04|Budget of walking bot can be around 3000rs.|
-|05|Size of walking bot should be small so that it can fit to biology lab.| 
+|05|Size of walking bot should be small, as it should be easily carried.| 
 
 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
 ### PRIORITY AMONG VARIOUS OBJECTIVES IS SET THROUGH A TECHNIQUE CALLED PAIR WISE COMPARISON CHART(PCC)
 
-|Objectives|Affordable|Safety|time of usage|weight|Score|
+|Objectives|Affordable|Safety|time of usage|Weight|Score|
 |----------|----------|------|----|---------|-----|
-|affordable|*|0|1|0|1|
-|safety|0|*|0|0|0|
-|time of usage|1|1|*|1|3|
-|weight|1|1|0|*|2|
+|Affordable|*|0|1|0|1|
+|Safety|0|*|0|0|0|
+|Time of usage|1|1|*|1|3|
+|Weight|1|1|0|*|2|
 
 
 ### RANK THE OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE AND THE LIST IS
@@ -63,21 +63,26 @@ BASED ON THE INFORMATION GATHERED THROUGH INTERACTION WITH CLIENTS, INITIAL SURV
 
  # PROBLEM DEFINITION VERSION 1.1
         
-Design for walking bot must be safe and it must have high battery power (time of usage)
+Design a walking it must have high battery power(time of usage) and low weight.
+
 # 1.3 IDENTIFY CONSTRAINTS
+
   ## 1.Small size and easy to handle.
-##   2.It should have easy maintenance.
+##   2.It should be easily maintained.
 ##   3.Material should not be delicate.
 
 # PROBLEM DEFINITION 1.2
- Design for walking bot must be safe and must have high battery power(time of usage) and should be small in size so that we can easily handle ,easy maintenance should be available,materials used in bot should not be delicate as it is preffered for children's in lab.
+ Design a walking bot must have high battery power(time of usage) and should be small in size so that we can easily handle, it should be easily maintained ,the materials used in bot should not be delicate as it is preffered for children's in lab.
 
 # 1.4 ESTABLISH FUNCTIONS
 ##  1.The walking bot should walk in all 4 directions.
-##  2.The walking bot should be designed in such a way that children's can understand the walking mechanism and diversity of spider.
-##  3.The spider should jump climb.
+##  2.The walking bot should be designed in such a way that the students can understand the walking mechanism and of spider.
+##  3.The spider should climb.
+## 4.It should detect the obstacles in front of him.
+
 # PROBLEM DEFINITION 1.3
-Design for walking bot must be safe and must have high battery power(time of usage) and should be small in size so that we can easily handle ,easy maintenance should be available,materials used in bot should not be delicate as it is prefered for children's in lab and the walking bot should walk in all 4 directions,the walking bot should be in such a way that by watching that children's can understand the walking mechanism,the spider should climb and jump.
+
+Design a walking bot it must have high battery power(time of usage) and should be small in size so that we can easily handle,it should be easily maintained, the materials used in bot should not be delicate as it is used by students in lab and the walking bot should walk in all 4 directions,the walking bot should be in such a way that the students can understand the walking mechanism,the spider should climb and should detect the obstacles.
 
                                     ----------------------------------------------------
 
