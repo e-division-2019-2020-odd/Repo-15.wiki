@@ -1,5 +1,5 @@
 #   NEED STATEMENT
-for upcoming event in KLETECH, there is a need for a walking bot which can explain diversity in the organism and there walking mechanism and even for entertainment purpose.
+For upcoming event in KLETECH, there is a need for a walking bot which can explain mechanism of walking and it should have high battery power(time of usage) 
  
 #  INTRODUCTION
  In this study, we design a six-legged walking insect robot whose structure is based on the biomechanics of the spider 
@@ -105,8 +105,8 @@ The Arduino microcontroller is the brain of this handmade DIY hexapod robot buil
 |01|2 mm of iron wire|for 1 front leg,2 back legs,1 right leg,2 middle legs for walking mechanism|https://www.instructables.com/
 |02| Acrylic or cardboard| For the base of walking bot|https://www.youtube.com/watch?v=Sd|
 |03| Plastic geared DC motor (RPM-100)| For  locomotion| https://www.youtube.com/watch?v=h9|
-|04|screw and bolts|for tightening for legs|https://www.youtube.com/watch?v=Vu_9TIeIRfQ|
-|05|drinking straw|can be used to make legs|https://nevonprojects.com/six-legged-spider-bot-using-klann-mechanism|
+|04|Screw and bolts|for tightening for legs|https://www.youtube.com/watch?v=Vu_9TIeIRfQ|
+|05|Drinking straw|can be used to make legs|https://nevonprojects.com/six-legged-spider-bot-using-klann-mechanism|
 |06|18 DOF aluminum |for a degree of freedom of walking|![](https://robu.in/wp-content/uploads/2017/07/robu-1-1.jpg)|
 
 
@@ -121,7 +121,7 @@ The Arduino microcontroller is the brain of this handmade DIY hexapod robot buil
 
 # 6.WHAT DIRECT SOLUTIONS ARE AVAILABLE FOR THE NEED STATEMENTS GIVEN FOR YOU? LIST ALL THOSE SOLUTIONS WITH IMAGES AND BRIEF DESCRIPTION WITH PROPER CITATION
 
-a.on need statement we had got to know the problem of a size that can be minimized by using simple materials and using  KLANN MECHANISM. It is outstanding that creatures can go over rough terrain at speeds which are remarkably higher than practically possible with wheeled vehicles. Indeed, even an individual, by getting down on each of the four legs if necessary, can travel or climb over terrain which is inaccessible for a wheeled or followed vehicle. It is therefore of immense enthusiasm to realize what machines for land locomotion can do if they are intended to imitate nature. Legged robots can be utilized for space missions on extraterrestrial planets and in risky places, for example, within an atomic reactor, giving autonomous legged robots a great potential. Low power consumption and weight are further advantages of walking robots, so it is important to use the minimum number of actuators. In this context, the goal for this project is to fabricate a six-legged robot that will stroll using Klann's mechanism.
+a. On need statement we had got to know the problem of a size that can be minimized by using simple materials and using  KLANN MECHANISM. It is outstanding that creatures can go over rough terrain at speeds which are remarkably higher than practically possible with wheeled vehicles. Indeed, even an individual, by getting down on each of the four legs if necessary, can travel or climb over terrain which is inaccessible for a wheeled or followed vehicle. It is therefore of immense enthusiasm to realize what machines for land locomotion can do if they are intended to imitate nature. Legged robots can be utilized for space missions on extraterrestrial planets and in risky places, for example, within an atomic reactor, giving autonomous legged robots a great potential. Low power consumption and weight are further advantages of walking robots, so it is important to use the minimum number of actuators. In this context, the goal for this project is to fabricate a six-legged robot that will stroll using Klann's mechanism.
 The kinematics of this robot will allow it to move on different terrain at different speeds. It has six links per leg 180 degrees of crank rotation per stride. The linkage consists of the frame, crank, two pivoted rockers, and two couplers all connected by pivot joints. The kinematics of robot structure enables it to convert the rotating motion of the crank into the movement of foot similar to that of creature strolling. The most important benefit of this mechanism is that it does not require microprocessor, controller and other actuator mechanisms.![](https://images-na.ssl-images-amazon.com/images/I/61ciR9QAHIL._SX425_.jpg)
 ## materials used
 ### Parts-
@@ -130,7 +130,7 @@ The kinematics of this robot will allow it to move on different terrain at diffe
 ### 03.Rod 
 ### 04.Shaft 
 ### 05.Couplings 
-### 06.terminal blocks
+### 06.Terminal blocks
 ### 07.Robot Frame Screws & Bolts 
 
 
@@ -164,13 +164,13 @@ Online market places:
 ## 8. Calculate cost estimation
 |slno|part|cost|
 |---|----|---|
-|1|Gear MOTORS|950|
-|2|DC Motors|350|
+|1|Gear MOTORS|850|
+|2|DC Motors|250|
 |3|Rod|100|
 |4|Shaft|200|
 |5|Couplings|300|
 |6|terminal blocks|450|
-|7|Robot Frame Screws & Bolts|1000|
+|7|Robot Frame Screws & Bolts|700|
 
 # ARTICLES RELATED
 
