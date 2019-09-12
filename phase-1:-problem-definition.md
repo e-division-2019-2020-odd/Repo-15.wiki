@@ -1,6 +1,6 @@
 # 1.DESIGNERS:HASHIM,JAY,SAMEE,BHAGYA
 # 2.CLIENT;KLETECH
-# 3.USERS;children's
+# 3.USERS;Students.
 
 |Sl.no|Questions such as|Answers|Objectives|Functions|Constraint|
 |----|-----------------|-------|----------|---------|----------|
@@ -26,7 +26,7 @@ OBTAIN THE INFORMATION THROUGH BASIC SURVEY AND CUSTOMER INTERACTION AND ARRIVE 
 |02|The product should be affordable.| Within 3000.|
 |03|Weight of the bot should be less than 2000grams.|The machines used should be light-weighted.|
 |04|The bot is used by students.|It should be easy to use.|
-|05|The bot should be easy to carry|It should be as small as possible.|
+|05|The bot should be easy to carry.|It should be as small as possible.|
 
 
 1.1 IDENTIFY CLIENT'S OBJECTIVES
