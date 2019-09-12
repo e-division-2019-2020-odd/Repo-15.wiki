@@ -78,7 +78,7 @@ Design a walking it must have high battery power(time of usage) and low weight.
 ##  1.The walking bot should walk in all 4 directions.
 ##  2.The walking bot should be designed in such a way that the students can understand the walking mechanism and of a spider.
 ##  3.The spider should climb.
-## 4.It should detect the obstacles in front of him.
+## 4.It should detect the obstacles in front of it.
 
 # PROBLEM DEFINITION 1.3
 
