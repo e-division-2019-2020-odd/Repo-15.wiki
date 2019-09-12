@@ -1,5 +1,5 @@
 # 1.DESIGNERS:HASHIM,JAY,SAMEE,BHAGYA
-# 2.CLIENT;
+# 2.CLIENT;KLETECH
 # 3.USERS;children's
 
 |Sl.no|Questions such as|Answers|Objectives|Functions|Constraint|
@@ -7,26 +7,26 @@
 |01|What kind of bot it should be?|It's a walking bot, based on the mechanism of the six-legged spider.|Yes|--|--|
 |02|How should be its walking mechanism?|The bot should be able to move in all four directions |Yes|Yes|--|
 |03|What should be the size of that walking bot?|It should be easy to carry.|--|--|yes|
-|04|For what application you want this walking bot|To use in lab so that students can understand it’s features and mechanisms.|Yes|--|--|
-|05|what about its mode of power?|It should use an battery.|Yes|--|--|
+|04|For what application you want this walking bot|To use in a lab so that students can understand it’s features and mechanisms.|Yes|--|--|
+|05|what about its mode of power?|It is powered through a battery.|Yes|--|--|
 |06|And what about it’s time of usage?|About two or three hours.|Yes|—-|—-|
-|07|What about it’s weight?|It should be within 2000grams.|Yes|--|—-|
-|08|What about it’s safety?|Yes,it must be safe to use, as it is used by children's|—-|Yes|--|
-|09|What will be your budget on this robot?|Around 3000.|Yes|—-|--|
-|10|What material can be used?|The material should not be delicate.|--|--|yes|
-|11|What about it’s maintenance?|It should be easily maintained.|--|--|yes|
-|12|Do you want the walking bot  to sense the obstacles|Yes it must sense the obstacles.|--|yes|--|
+|07|What about its weight?|It should be within 2000grams.|Yes|--|—-|
+|08|What about its safety features?|Yes, it must be safe to use, as it is used by students.|—-|Yes|--|
+|09|What will be your budget on this robot?|Around 3000rs.|Yes|—-|--|
+|10|What material can be used?|The the material should be durable and should not be delicate.|--|--|yes|
+|11|What about its maintenance?|It should be easily maintained.|--|--|yes|
+|12|Do you want the walking bot to sense the obstacles|Yes it must sense the obstacles.|--|yes|--|
 |13|Do you want the walking bot to climb?|Yes, it should climb.|--|yes|--|
 
 OBTAIN THE INFORMATION THROUGH BASIC SURVEY AND CUSTOMER INTERACTION AND ARRIVE AT REQUIREMENTS
 
 |Sl.no|Observation and from lit survey|Requirements|
 |-----|-------------------------------|------------|
-|01|After long usage the battery may die.|There must long lasting battery.|
-|02|The product should be affordable.|Within 3000.|
-|03|Weight of the bot should be less than 2000grams|The machines used should be light weighted.|
-|04|The bot is used by children’s|It should be easy to use.|
-|05|The bot should be easy to carry|It should as small as possible.|
+|01|After long usage the battery may die.|There must long-lasting battery.|
+|02|The product should be affordable.| Within 3000.|
+|03|Weight of the bot should be less than 2000grams.|The machines used should be light-weighted.|
+|04|The bot is used by students.|It should be easy to use.|
+|05|The bot should be easy to carry|It should be as small as possible.|
 
 
 1.1 IDENTIFY CLIENT'S OBJECTIVES
@@ -35,7 +35,7 @@ OBTAIN THE INFORMATION THROUGH BASIC SURVEY AND CUSTOMER INTERACTION AND ARRIVE 
 
 |Sl.no|Objectives|
 |-----|----------|
-|01|The bot should have a mechanism of six-legged spider.|
+|01|The bot should have a mechanism of a six-legged spider.|
 |02|Mode of power should be from battery.|
 |03|The weight of walking bot can be around 2kg.|
 |04|Budget of walking bot can be around 3000rs.|
@@ -72,11 +72,11 @@ Design a walking it must have high battery power(time of usage) and low weight.
 ##   3.Material should not be delicate.
 
 # PROBLEM DEFINITION 1.2
- Design a walking bot must have high battery power(time of usage) and should be small in size so that we can easily handle, it should be easily maintained ,the materials used in bot should not be delicate as it is preffered for children's in lab.
+ Design a walking bot must have high battery power(time of usage) and should be small in size so that we can easily handle, it should be easily maintained, the materials used in bot should not be delicate as it is preferred for children's in a lab.
 
 # 1.4 ESTABLISH FUNCTIONS
 ##  1.The walking bot should walk in all 4 directions.
-##  2.The walking bot should be designed in such a way that the students can understand the walking mechanism and of spider.
+##  2.The walking bot should be designed in such a way that the students can understand the walking mechanism and of a spider.
 ##  3.The spider should climb.
 ## 4.It should detect the obstacles in front of him.
 
