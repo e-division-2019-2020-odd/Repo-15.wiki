@@ -6,7 +6,7 @@ For upcoming event in KLETECH, there is a need for a walking bot which can expla
  .the walking bot is driven by two stepper motor. A six-bar Watt's chain forms the kinematic chain for the legs and is 
  actuated by a cam mechanism and transmission bar. Springs mounted on the legs mimic important muscle characteristics. The motion mechanisms are governed by a PLC controller.
 
-###  DESIGN OF SIX-LEGGED WALKING INSECT BOT
+###  DESIGN OF SIX-LEGGED WALKING INsECT BOT
  Our design is inspired by the creature rather than an attempt to copy it since that is not always possible or desirable with current technology. Although the locomotion of animals, including many insects, is superior to current bots, we use a different design for our legged robot than that found in nature
 
 ###  Design of the leg mechanism For legged robots,
