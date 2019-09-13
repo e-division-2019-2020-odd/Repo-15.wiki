@@ -5,33 +5,42 @@ Design a walking bot it must have high battery power(time of usage) and should b
 # LIST THE INPUTS,OUTPUTS OF THE SYSTEM AND REPRESENT BLACK BOX MODEL:
 
 
-|energy/data/material|input|outputs|
+|energy/data/material|inputS|outputs|
 |--------------------|-----|-------|
 |energy|electrical energy|mechanical energy|
 |material|remoting the bot with the help of remote sensors|the bot starts to move OR it starts its mechanism|
 |data|type of locomotion(jump,run,walk)|the result of that locomotion|
 
- BLACK BOX MODEL FOR WAKING BOT
+#  BLACK BOX MODEL FOR WAKING BOT
 
  |ENERGY(ELECTRICAL ENERGY)|=====|MECHANICAL ENERGY|
  |-------------------------|-----|-----------------|
  |DATA(INSTRUCTING TYPE OF LOCOMOTION TO BE PERFORMED)|=====|THE RESULT OF THAT KIND OF LOCOMOTION|
  |MATERIAL(REMOTING THE BOT)|=====|IT STARTS ITS MECHANISM|             
 
-## LIST THE FUNCTIONS OF THE WALKING BOT:
+ # LIST THE FUNCTIONS OF THE WALKING BOT:
 
-1.operating the bot my remote control
-2.selection of type of locomotion by pressing in remote sensor
-3.types of locomotion's like jumping walking climbing 
-4.sensing mechanism
-5.sensing of touch(it moves up by touching its head part)
-6.checking the obstacles
-7.entertainment
-8.voices can be inserted in the bot like saying "hello children's"
-9.some data monitoring  can be secured in bot
-10.data monitoring like it can display time,weather,date
+1.Operating the bot by remote control.
 
-## FUNCTION TREE:
+2.Selection of type of locomotion by pressing in remote sensor.
+
+3.Types of locomotion's like jumping walking climbing.
+ 
+4.Sensing mechanism.
+
+5.Sensing of touch(it moves up by touching its head part).
+
+6.Checking the obstacles.
+
+7.Entertainment.
+
+8.Voices can be inserted in the bot like saying "hello children's".
+
+9.Some data monitoring  can be secured in bot.
+
+10.Data monitoring like it can display time,weather,date.
+
+# FUNCTION TREE:
 
 
 |1.|REMOTE CONTROL|2.SENSING MECHANISM |3.entertainment|4.DATA MONITORING| 
@@ -42,7 +51,11 @@ Design a walking bot it must have high battery power(time of usage) and should b
 
 # WRITE THE GLASS BOX REPRESENTATION OF THE SYSTEM IN TERMS OF FUNCTIONAL BLOCKS (REQUIREMENTS IN THE WALKING BOT WITH RESPECT TO ACTION)
 
-|INPUT|OUTPUT|
+|ENERGY/DATA/MATERIAL|INPUT|OUTPUT|
+|--------------------|-----|------|
+|ENERGY|Electrical|mechanical|
+|MATERIAL|touch mechanism for activating the bot|starting of bot|
+|DATA|for the acknowledgement of kind of locomotion to be preformed for how much time and displaying the time of ending|locomotion like jumping,climbing|
 
 
 
