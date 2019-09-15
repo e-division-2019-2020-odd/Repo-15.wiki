@@ -58,8 +58,16 @@ Design a walking bot it must have high battery power(time of usage) and should b
 |DATA|for the acknowledgement of kind of locomotion to be preformed for how much time and displaying the time of ending|locomotion like jumping,climbing|
 
 
+# MORPHOLOGICAL CHART
 
 
+
+|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
+|--------|------|------|------|------|
+|1.REMOTE CONTROL|VOICE CONTROL|RADIO CONTROL|PROGRAMMING CONTROL|INFRARED CONTROL|
+|2.SENSING|TEMPERATURE|ACCELEROMETER|IR SENSORS|LIGHT SENSORS|
+|3.VOICE INSTRUCTIONS|VOICE+TEXT BOTS|BING API|AMAZON POLLY|CHAT SETUP|
+|4.DATA MONITORING|PROCESS MONITORING(INPUTS AND OUTPUTS)|COMPLIANE MONITORING(REQUIREMENTS)|CONTEXT MONITORING(OVERALL SEETING)|RESULT MONITORING(CHECKING)|
 
 
 
