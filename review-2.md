@@ -67,6 +67,9 @@ Design a walking bot it must have high battery power(time of usage) and should b
 
 # MORPHOLOGICAL CHART
 
+
+
+
 |FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |--------|------|------|------|------|
 |1.REMOTE CONTROL|VOICE CONTROL|RADIO CONTROL|PROGRAMMING CONTROL|INFRARED CONTROL|
