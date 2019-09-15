@@ -43,24 +43,29 @@ Design a walking bot it must have high battery power(time of usage) and should b
 # FUNCTION TREE:
 
 
-|1.|REMOTE CONTROL|2.SENSING MECHANISM |3.entertainment|4.DATA MONITORING| 
-|--|--------------|--------------------|---------------|-----------------|    
-|* |selection of type of locomotion|* sensing of touch| * voices can be inserted in bot like saying "HELLO CHILDREN'S"|* it can display date time weather|            
-|* |types of locomotion like jumping,climbing|* sensing and checking of obstacle|
+|1.|REMOTE CONTROL|2.SENSING MECHANISM |3.entertainment|4.DATA MONITORING|5.usage of motors| 
+|--|--------------|--------------------|---------------|-----------------|-----------------|    
+|* |selection of type of locomotion|* sensing of touch| * voices can be inserted in bot like saying "HELLO CHILDREN'S"|* it can display date time weather|* dc motors|            
+|* |types of locomotion like jumping,climbing|* sensing and checking of obstacle|-|-|servo motors|
 
 
 # WRITE THE GLASS BOX REPRESENTATION OF THE SYSTEM IN TERMS OF FUNCTIONAL BLOCKS (REQUIREMENTS IN THE WALKING BOT WITH RESPECT TO ACTION)
 
-|ENERGY/DATA/MATERIAL|INPUT|OUTPUT|
-|--------------------|-----|------|
-|ENERGY|Electrical|mechanical|
-|MATERIAL|touch mechanism for activating the bot|starting of bot|
-|DATA|for the acknowledgement of kind of locomotion to be preformed for how much time and displaying the time of ending|locomotion like jumping,climbing|
+
+01.selection of type of locomotion=jumping,walking,climbing etc
+
+02.sensing of touch=movies its head upward by touching its head
+
+03.sensing and checking obstacle=if any obstacle change the direction
+
+04.usage of servo and dc motors=fast working of bot with more efficiency
+
+05.display of date time weather=more effective 
+ 
+
 
 
 # MORPHOLOGICAL CHART
-
-
 
 |FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |--------|------|------|------|------|
