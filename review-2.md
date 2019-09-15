@@ -1,5 +1,5 @@
 # PROBLEM DEFINITION:
-Design a walking bot it must have high battery power(time of usage) and should be small in size so that we can easily handle,it should be easily maintained, the materials used in bot should not be delicate as it is used by students in lab and the walking bot should walk in all 4 directions,the walking bot should be in such a way that the students can understand the walking mechanism,the spider should climb and should detect the obstacles.
+Design a walking bot it must have high battery power(time of usage) and should be small in size so that we can easily handle,it should be easily maintained, the materials used in bot should not be delicate as it is used by students in lab and the walking bot should move in all 4 directions,the walking bot should be in such a way that the students can understand the walking mechanism,the spider should climb and should detect the obstacles.
 
                                 
 # LIST THE INPUTS,OUTPUTS OF THE SYSTEM AND REPRESENT BLACK BOX MODEL:
