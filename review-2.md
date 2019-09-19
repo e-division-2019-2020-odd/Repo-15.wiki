@@ -49,11 +49,11 @@ Design a walking bot it must have high battery power(time of usage) and should b
 
 01.Selection of type of locomotion=Jumping,walking,climbing etc.
 
-02.Ruggedness and durability=Rugged body covering which opposes bot from getting damaged. 
+02.Ruggedness and durability=Rugged body covering, which opposes bot from getting damaged. 
 
-03.Sensing and checking obstacle=If any obstacle change the direction.
+03.Sensing and checking obstacle=If any obstacle, change the direction.
 
-04.Usage of servo and dc motors=Fast working of bot with more efficiency.
+04.Usage of servo and dc motors=Working of bot with more efficiency.
 
 
  
