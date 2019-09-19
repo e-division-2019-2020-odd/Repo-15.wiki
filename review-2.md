@@ -20,13 +20,13 @@ Design a walking bot it must have high battery life (time of usage) and should b
 
  # LIST THE FUNCTIONS OF THE WALKING BOT:
 
-1.Bot should be controlled through programming.
+1. The bot should be controlled through programming.
 
-2.To sense the obstacles.
+2. To sense the obstacles.
 
 3.Types of locomotion like walking, climbing.
  
-4.Bot should rotate and climb .
+4. The bot should rotate and climb.
 
 5. Some data monitoring can be secured in bot.
 
@@ -35,21 +35,21 @@ Design a walking bot it must have high battery life (time of usage) and should b
 
 
 |*|1.REMOTE CONTROL|2.SENSING MECHANISM |3.DATA MONITORING|4.usage of motors| 
-|--|--------------|--------------------|---------------|-----------------|-----------------|    
-|* |selection of type of locomotion|* sensing of touch|* it can display date time weather|* dc motors|            
-|* |types of locomotion like jumping,climbing|* sensing and checking of obstacle|-|servo motors|
+|--|--------------|--------------------|---------------|-----------------|    
+|* |selection of a type of locomotion|* sensing of touch|* it can display date time weather|* dc motors|            
+|* |types of locomotion like jumping, climbing|* sensing and checking of obstacle|-|servo motors|
 
 
 # WRITE THE GLASS BOX REPRESENTATION OF THE SYSTEM IN TERMS OF FUNCTIONAL BLOCKS (REQUIREMENTS IN THE WALKING BOT WITH RESPECT TO ACTION)
 
 
-01.Selection of type of locomotion=Jumping,walking,climbing etc.
+01.Selection of type of locomotion=Jumping, walking, climbing, etc.
 
 02.Ruggedness and durability=Rugged body covering, which opposes bot from getting damaged. 
 
-03.Sensing and checking obstacle=If any obstacle, change the direction.
+03. Sensing and checking obstacle=If any obstacle, change the direction.
 
-04.Usage of servo and dc motors=Working of bot with more efficiency.
+04.Usage of servo and dc motors=Working of the bot with more efficiency.
 
 
  
