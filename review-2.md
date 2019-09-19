@@ -54,7 +54,7 @@ Design a walking bot it must have high battery power(time of usage) and should b
 
 01.selection of type of locomotion=jumping,walking,climbing etc
 
-02.sensing of touch=movies its head upward by touching its head
+02.sensing of touch=moves its head upward by touching its head
 
 03.sensing and checking obstacle=if any obstacle change the direction
 
