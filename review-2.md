@@ -2,14 +2,14 @@
 Design a walking bot it must have high battery power(time of usage) and should be small in size so that we can easily handle,it should be easily maintained, the materials used in bot should not be delicate as it is used by students in lab and the walking bot should move in all 4 directions,the walking bot should be in such a way that the students can understand the walking mechanism,the spider should climb and should detect the obstacles.
 
                                 
-# LIST THE INPUTS,OUTPUTS OF THE SYSTEM AND REPRESENT BLACK BOX MODEL:
+# LIST THE INPUTS, OUTPUTS OF THE SYSTEM AND REPRESENT BLACK BOX MODEL:
 
 
-|energy/data/material|inputS|outputs|
+|Energy/Data/Material|InputS|Outputs|
 |--------------------|-----|-------|
-|energy|electrical energy|mechanical energy|
-|material|remoting the bot with the help of remote sensors|the bot starts to move OR it starts its mechanism|
-|data|type of locomotion(jump,run,walk)|the result of that locomotion|
+|Energy|Electrical energy|Mechanical energy|
+|Material|Remoting the bot with the help of remote sensors.|The bot starts to move OR it starts its mechanism|
+|Data|Type of locomotion(climb,rotate,walk)|The result of that locomotion|
 
 #  BLACK BOX MODEL FOR WAKING BOT
 
@@ -22,30 +22,25 @@ Design a walking bot it must have high battery power(time of usage) and should b
 
 1.Operating the bot by remote control.
 
-2.Selection of type of locomotion by pressing in remote sensor.
+2.Selection of type of locomotion by pressing in the remote sensor.
 
-3.Types of locomotion's like jumping walking climbing.
+3.Types of locomotions like walking, climbing.
  
 4.Sensing mechanism.
 
 5.Sensing of touch(it moves up by touching its head part).
 
-6.Checking the obstacles.
+6. Checking the obstacles.
 
-7.Entertainment.
+7. Some data monitoring can be secured in bot.
 
-8.Voices can be inserted in the bot like saying "hello children's".
-
-9.Some data monitoring  can be secured in bot.
-
-10.Data monitoring like it can display time,weather,date.
 
 # FUNCTION TREE:
 
 
 |1.|REMOTE CONTROL|2.SENSING MECHANISM |3.entertainment|4.DATA MONITORING|5.usage of motors| 
 |--|--------------|--------------------|---------------|-----------------|-----------------|    
-|* |selection of type of locomotion|* sensing of touch| * voices can be inserted in bot like saying "HELLO CHILDREN'S"|* it can display date time weather|* dc motors|            
+|* |selection of type of locomotion|* sensing of touch| * voices can be inserted in bot-like saying "HELLO CHILDREN'S"|* it can display date time weather|* dc motors|            
 |* |types of locomotion like jumping,climbing|* sensing and checking of obstacle|-|-|servo motors|
 
 
