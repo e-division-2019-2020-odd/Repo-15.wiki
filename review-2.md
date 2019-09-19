@@ -5,7 +5,7 @@ Design a walking bot it must have high battery power(time of usage) and should b
 # LIST THE INPUTS, OUTPUTS OF THE SYSTEM AND REPRESENT BLACK BOX MODEL:
 
 
-|Energy/Data/Material|InputS|Outputs|
+|Energy/Data/Material|Inputs|Outputs|
 |--------------------|-----|-------|
 |Energy|Electrical energy|Mechanical energy|
 |Material|Remoting the bot with the help of remote sensors.|The bot starts to move OR it starts its mechanism|
