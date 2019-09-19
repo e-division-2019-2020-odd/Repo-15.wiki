@@ -24,7 +24,7 @@ Design a walking bot it must have high battery life (time of usage) and should b
 
 2. To sense the obstacles.
 
-3.Types of locomotion like walking, climbing.
+3. Types of locomotion like walking, climbing.
  
 4. The bot should rotate and climb.
 
