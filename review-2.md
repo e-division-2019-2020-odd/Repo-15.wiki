@@ -47,7 +47,7 @@ Design a walking bot it must have high battery life (time of usage) and should b
 
 02.Ruggedness and durability=Rugged body covering, which opposes bot from getting damaged. 
 
-03. Sensing and checking obstacle=If any obstacle, change the direction.
+03.Sensing and checking obstacle=If any obstacle, change the direction.
 
 04.Usage of servo and dc motors=Working of the bot with more efficiency.
 
