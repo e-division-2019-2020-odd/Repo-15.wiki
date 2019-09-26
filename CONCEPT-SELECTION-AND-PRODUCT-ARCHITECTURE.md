@@ -22,3 +22,6 @@
 |Weight|__|__|Datum|__|
 |Affordable|__|__|Datum|__|
 |Safety|__|__|Datum|__|
+|+ score|__|__|Datum|__|
+|- score|__|__|Datum|__|
+|Total score|__|__|Datum|__|
