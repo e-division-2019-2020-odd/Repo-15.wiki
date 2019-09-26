@@ -17,8 +17,8 @@
 ## PUGH CHART
 
 |Objectives|Design 1|Design 2|Design 3|Design 4|
-|----------|--------|--------|-—------|--------|
+|----------|--------|--------|--------|--------|
 |Time of usage|__|__|Datum|__|
 |Weight|__|__|Datum|__|
 |Affordable|__|__|Datum|__|
-|Safety__|__|Datum|__|
+|Safety|__|__|Datum|__|
