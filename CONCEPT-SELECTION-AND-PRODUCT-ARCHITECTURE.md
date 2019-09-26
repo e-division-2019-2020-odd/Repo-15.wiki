@@ -18,11 +18,11 @@
 
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |----------|--------|--------|--------|--------|
-|Time of usage|__|__|Datum|__|
-|Weight|__|__|Datum|__|
-|Affordable|__|__|Datum|__|
-|Safety|__|__|Datum|__|
-|+ score|__|__|Datum|__|
+|Time of usage|--|-|Datum|+|
+|Weight|--|+|Datum|+|
+|Affordable|++|+|Datum|--|
+|Safety|++|--|Datum|+|
+|+ score||__|Datum|__|
 |- score|__|__|Datum|__|
 |Total score|__|__|Datum|__|
 
