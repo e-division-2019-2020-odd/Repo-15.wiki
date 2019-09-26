@@ -8,7 +8,7 @@
 ## Assigning weightage for the stated objectives.
 
 |Objectives|Weightage|
-|—-—-—--—-—|------—-|
+|—-—-—--—-—|----—----|
 |Time of usage|9|
 |Weight|8|
 |Affordable|7|
