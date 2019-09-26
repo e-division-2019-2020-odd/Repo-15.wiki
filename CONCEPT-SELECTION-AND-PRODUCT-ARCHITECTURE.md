@@ -5,7 +5,7 @@
 3. Affordable.
 4. Safety.
 
-## Assigning weightage for the stated objectives.
+##1. Assigning weightage for the stated objectives.
 
  |Objectives|Weightage|
  |----------|---------|
@@ -14,7 +14,7 @@
  |Affordable|7|
  |Safety|6|
 
-## PUGH CHART
+## 2.PUGH CHART
 
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |----------|--------|--------|--------|--------|
@@ -28,7 +28,7 @@
 
 
 
-JUSTIFICATIONS:
+3.JUSTIFICATIONS:
 
 |DESIGN IDEA NO|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |--------------|----------|-----------|-------------|
@@ -52,4 +52,60 @@ JUSTIFICATIONS:
 ||PORTABILITY|
 ||USE OF STANDARD PARTS|
 ||COST|
+
+4.SELECTED DESIGN
+
+
+
+
+
+
+
+
+
+
+5.CLUSTERING OF SUB FUNCTIONS AND FUNCTIONS TO SUB SYSTEM IN FUNCTION TREE
+
+
+
+
+
+
+
+
+
+6.IDENTIFIED LIST OF SUBSYSTEM
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+7.FUNCTIONAL TREE VS COMPONENT HIRARCY
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+8.SYSTEM INTERACTION DETAILS
+
+
 
