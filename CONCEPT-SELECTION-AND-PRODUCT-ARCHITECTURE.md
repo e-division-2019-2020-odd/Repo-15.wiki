@@ -7,9 +7,18 @@
 
 ## Assigning weightage for the stated objectives.
 
-|Objectives|Weightage|
-|—---------|---------|
-|Time of usage|9|
-|Weight|8|
-|Affordable|7|
-|Safety|6|
+ |Objectives|Weightage|
+ |----------|---------|
+ |Time of usage|9|
+ |Weight|8|
+ |Affordable|7|
+ |Safety|6|
+
+## PUGH CHART
+
+|Objectives|Design 1|Design 2|Design 3|Design 4|
+|----------|--------|--------|-—------|--------|
+|Time of usage|__|__|Datum|__|
+|Weight|__|__|Datum|__|
+|Affordable|__|__|Datum|__|
+|Safety__|__|Datum|__|
