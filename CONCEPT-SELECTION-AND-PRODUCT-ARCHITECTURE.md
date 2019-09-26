@@ -9,7 +9,7 @@
 
 |Objectives|Weightage|
 
-|—-—-—--—-—-|------—-|
+|—-—-—--—-—|------—-|
 
 |Time of usage|9|
 |Weight|8|
