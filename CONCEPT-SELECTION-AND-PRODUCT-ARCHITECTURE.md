@@ -25,3 +25,31 @@
 |+ score|__|__|Datum|__|
 |- score|__|__|Datum|__|
 |Total score|__|__|Datum|__|
+
+
+
+JUSTIFICATIONS:
+
+|DESIGN IDEA NO|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
+|--------------|----------|-----------|-------------|
+|1|SAFETY|
+||EASE TO USE|
+||PORTABILITY|
+||USE OF STANDARD PARTS|
+||COST|
+|2|SAFETY|
+||EASE TO USE|
+||PORTABILITY|
+||USE OF STANDARD PARTS|
+||COST|
+|3|SAFETY|
+||EASE TO USE|
+||PORTABILITY|
+||USE OF STANDARD PARTS|
+||COST|
+|4|SAFETY|
+||EASE TO USE|
+||PORTABILITY|
+||USE OF STANDARD|
+||COST|
+
