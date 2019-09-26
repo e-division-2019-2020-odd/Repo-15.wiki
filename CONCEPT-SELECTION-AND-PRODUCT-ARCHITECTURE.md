@@ -18,14 +18,14 @@
 
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |----------|--------|--------|--------|--------|
-|Time of usage|--|-|Datum|+|
-|Weight|--|+|Datum|+|
-|Affordable|++|+|Datum|--|
-|Safety|++|--|Datum|+|
-|+ score||__|Datum|__|
+|SAFETY|--|-|Datum|+|
+|EASE TO USE|--|+|Datum|+|
+|PORTABILITY|++|+|Datum|--|
+|USE OF STANDARD PARTS|++|--|Datum|+|
+|COST||__|Datum|__|
+|+ score|__|__|Datum|__|
 |- score|__|__|Datum|__|
-|Total score|__|__|Datum|__|
-
+|TOTAL|
 
 
 # 3.JUSTIFICATIONS:
