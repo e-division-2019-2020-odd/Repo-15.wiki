@@ -1,11 +1,11 @@
-## Below are the identified and prioritised objectives.
+# Below are the identified and prioritised objectives.
 
 1. Time of usage.
 2. Weight.
 3. Affordable.
 4. Safety.
 
-##1. Assigning weightage for the stated objectives.
+# 1. Assigning weightage for the stated objectives.
 
  |Objectives|Weightage|
  |----------|---------|
@@ -14,7 +14,7 @@
  |Affordable|7|
  |Safety|6|
 
-## 2.PUGH CHART
+ # 2.PUGH CHART
 
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |----------|--------|--------|--------|--------|
@@ -28,7 +28,7 @@
 
 
 
-3.JUSTIFICATIONS:
+# 3.JUSTIFICATIONS:
 
 |DESIGN IDEA NO|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |--------------|----------|-----------|-------------|
@@ -53,7 +53,7 @@
 ||USE OF STANDARD PARTS|
 ||COST|
 
-4.SELECTED DESIGN
+# 4.SELECTED DESIGN
 
 
 
@@ -64,7 +64,7 @@
 
 
 
-5.CLUSTERING OF SUB FUNCTIONS AND FUNCTIONS TO SUB SYSTEM IN FUNCTION TREE
+# 5.CLUSTERING OF SUB FUNCTIONS AND FUNCTIONS TO SUB SYSTEM IN FUNCTION TREE
 
 
 
@@ -74,22 +74,7 @@
 
 
 
-6.IDENTIFIED LIST OF SUBSYSTEM
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-7.FUNCTIONAL TREE VS COMPONENT HIRARCY
+# 6.IDENTIFIED LIST OF SUBSYSTEM
 
 
 
@@ -104,8 +89,23 @@
 
 
 
+# 7.FUNCTIONAL TREE VS COMPONENT HIRARCY
 
-8.SYSTEM INTERACTION DETAILS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 8.SYSTEM INTERACTION DETAILS
 
 
 
