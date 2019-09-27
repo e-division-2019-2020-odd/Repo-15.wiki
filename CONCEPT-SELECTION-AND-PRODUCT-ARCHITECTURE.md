@@ -49,7 +49,7 @@
 ||Safety|
 
 # 4.SELECTED DESIGN
-
+ACCORDING TO THE PUGH CHART ,DESIGN 3 SCORES THE HIGHEST AND IS BEST AMONG 4 DESIGNS,DESIGN 3 IS SELECTED
 ![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-09-27%20at%2013.20.45(1).jpeg)
 
 
@@ -90,11 +90,11 @@
 
 
 # 7.FUNCTIONAL TREE VS COMPONENT HIRARCY
-
+FUNCTIONAL TREE
 ![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/ft.jpeg)
 
 
-
+COMPONENT HIERARCHY
 ![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/ch.jpeg)
 
 
