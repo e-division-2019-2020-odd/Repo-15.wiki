@@ -30,11 +30,7 @@ Design a walking bot it must have high battery life (time of usage) and should b
 # FUNCTION TREE:
 
 
-|*|1.REMOTE CONTROL|2.SENSING MECHANISM |3.DATA MONITORING|4.usage of motors| 
-|--|--------------|--------------------|---------------|-----------------|    
-|* |selection of a type of locomotion|--|* it can display the battery remaining|* dc motors|            
-|* |Types of locomotion like jumping, climbing|* sense and check the obstacles.|-|servo motors|
-
+![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/funt.jpeg)
 
 # WRITE THE GLASS BOX REPRESENTATION OF THE SYSTEM IN TERMS OF FUNCTIONAL BLOCKS (REQUIREMENTS IN THE WALKING BOT WITH RESPECT TO ACTION)
 
