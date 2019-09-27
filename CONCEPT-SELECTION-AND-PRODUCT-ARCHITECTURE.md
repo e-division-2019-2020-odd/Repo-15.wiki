@@ -18,13 +18,13 @@
 
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |----------|--------|--------|--------|--------|
-|TIME USAGE|--|-|Datum|+|
-|WEIGHT|--|+|Datum|+|
-|AFFORDABLE|++|+|Datum|--|
-|SAFETY|++|--|Datum|+|
-|+ SCORE|__|__|Datum|__|
-|- SCORE|__|__|Datum|__|
-|TOTAL SCORE|--|--|Datum|--|
+|TIME USAGE|++|datum|+|-|
+|WEIGHT|-|datum|+|+|
+|AFFORDABLE|0|datum|+|--|
+|SAFETY|-|datum|+|0|
+|+ SCORE|+18|datum|+30|+8|
+|- SCORE|-14|datum|0|-23|
+|TOTAL SCORE|+4|datum|+30|-15|
 
 
 # 3.JUSTIFICATIONS:
