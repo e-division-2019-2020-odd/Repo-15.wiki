@@ -31,26 +31,22 @@
 
 |DESIGN IDEA NO|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |--------------|----------|-----------|-------------|
-|1|SAFETY|
-||EASE TO USE|
-||PORTABILITY|
-||USE OF STANDARD PARTS|
-||COST|
-|2|SAFETY|
-||EASE TO USE|
-||PORTABILITY|
-||USE OF STANDARD PARTS|
-||COST|
-|3|SAFETY|
-||EASE TO USE|
-||PORTABILITY|
-||USE OF STANDARD PARTS|
-||COST|
-|4|SAFETY|
-||EASE TO USE|
-||PORTABILITY|
-||USE OF STANDARD PARTS|
-||COST|
+|1|Time usage|+18|because it has lithium-ion battery.|
+||Weight|-8|
+||Affordable|0|
+||Safety|-6|
+|2|Time usage|Datum|
+||Weight|Datum|
+||Affordable|Datum|
+||Safety|Datum|
+|3|Time usage|+9|
+||Weight|+8|
+||Affordable|+7|
+||Safety|+6|
+|4|Time usage|
+||Weight|
+||Affordable|
+||Safety|
 
 # 4.SELECTED DESIGN
 
