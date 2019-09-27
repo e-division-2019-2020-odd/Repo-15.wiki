@@ -94,7 +94,7 @@ CLUSTERING OF ASSOCIATED FUNCTIONS AND SUB FUNCTIONS INTO MODULE
 
 COMPONENT HIRERACHY
 
-https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/ch.jpeg
+![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/ch.jpeg)
 
 
 
