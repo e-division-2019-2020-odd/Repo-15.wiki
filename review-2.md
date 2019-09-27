@@ -13,11 +13,7 @@ Design a walking bot it must have high battery life (time of usage) and should b
 
 #  BLACK BOX MODEL FOR WAKING BOT
 
- |ENERGY(ELECTRICAL ENERGY)|=====|MECHANICAL ENERGY|
- |-------------------------|-----|-----------------|
- |DATA(INSTRUCTING TYPE OF LOCOMOTION TO BE PERFORMED)|=====|THE RESULT OF THAT KIND OF LOCOMOTION|
- |MATERIAL(REMOTING THE BOT)|=====|IT STARTS ITS MECHANISM|             
-
+ ![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/bb.jpeg)
  # LIST THE FUNCTIONS OF THE WALKING BOT:
 
 1. The bot should be controlled through programming.
