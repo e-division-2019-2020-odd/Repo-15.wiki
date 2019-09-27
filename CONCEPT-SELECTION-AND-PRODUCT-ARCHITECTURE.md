@@ -39,24 +39,35 @@
 ||Weight|Datum|
 ||Affordable|Datum|
 ||Safety|Datum|
-|3|Time usage|+9|
-||Weight|+8|
+|3|Time usage|+9|its works through li-ion battery|
+||Weight|+9|the whole structure is made such a way that it has formations in it which makes the structure light weighted|
 ||Affordable|+7|
-||Safety|+6|
+||Safety|+6|the body has rugged armor coverings which is safety for the purpose of demonstration in labs|  
 |4|Time usage|
 ||Weight|
 ||Affordable|
 ||Safety|
 
 # 4.SELECTED DESIGN
-according to the PUGH chart ,design 3 scores the highest and is the best among the 4 designs,design 1 is selected
-![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-09-27%20at%2013.20.45(1).jpeg)
 
 
-# 5.CLUSTERING OF SUB FUNCTIONS AND FUNCTIONS IN TO FUNCTION TREE
 
 
-![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/wob.jpeg)
+
+
+
+
+
+
+# 5.CLUSTERING OF SUB FUNCTIONS AND FUNCTIONS TO SUB SYSTEM IN FUNCTION TREE
+
+
+
+
+
+
+
+
 
 # 6.IDENTIFIED LIST OF SUBSYSTEM
 
@@ -80,20 +91,15 @@ according to the PUGH chart ,design 3 scores the highest and is the best among t
 
 
 
-# 7.FUNCTIONAL TREE VS COMPONENT HIERARCHY
-
-FUNCTIONAL STRUCTURE
-
-![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/ft.jpeg)
-
-
-## CLUSTERING OF ASSOCIATED FUNCTIONS AND SUB FUNCTIONS INTO MODULE
+# 7.FUNCTIONAL TREE VS COMPONENT HIRARCY
 
 
 
-## COMPONENT HIRERACHY
 
-![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/ch.jpeg)
+
+
+
+
 
 
 
@@ -113,9 +119,7 @@ FUNCTIONAL STRUCTURE
 ||spatial|yes|no|no|
 
 1.there is no transfer of material from launching to locomotory but there is transfer of energy 
-
 2.there is transfer of material from working unit to controlling unit
-
 3.there is no transfer of material from working to instruction unit
 
 
@@ -129,14 +133,12 @@ FUNCTIONAL STRUCTURE
 ||spatial|yes|no|no|
 
 1.as there is battery in the basement there is no flow of energy from the basement to working unit and sensing unit
-
 2.launching unit should be moved in order to set the target so there is motion between the working and basement
-
 3.the movement is controlled by remote control
 
 
 
-|--|--|working unit|locomotory unit|basement unit|
+|--|--|working unit|sensing unit|basement unit|
 |--|--|------------|------------|-------------|
 |sensing unit|material|yes|no|no|
 ||energy|no|yes|no|
@@ -144,15 +146,8 @@ FUNCTIONAL STRUCTURE
 ||spatial|yes|no|no|
 
 1.there is no transfer of material from sensing to working unit
-
 2.controlling of sensing is done by ir sensors
 
 
-|--|--|working unit|locomotory unit|sensing unit|
+|--|--|working unit|sensing unit|basement unit|
 |--|--|------------|------------|-------------|
-|basement unit|material|no|no|no|
-||energy|no|no|no|
-||data|no|no|no|
-||spatial|yes|yes|yes|
-
-1.working is controlled by remote
