@@ -91,7 +91,7 @@
 
 
 
-# 7.FUNCTIONAL TREE VS COMPONENT HIRARCY
+# 7.FUNCTIONAL TREE VS COMPONENT HIERARCHY
 
 
 
@@ -119,7 +119,9 @@
 ||spatial|yes|no|no|
 
 1.there is no transfer of material from launching to locomotory but there is transfer of energy 
+
 2.there is transfer of material from working unit to controlling unit
+
 3.there is no transfer of material from working to instruction unit
 
 
@@ -133,12 +135,14 @@
 ||spatial|yes|no|no|
 
 1.as there is battery in the basement there is no flow of energy from the basement to working unit and sensing unit
+
 2.launching unit should be moved in order to set the target so there is motion between the working and basement
+
 3.the movement is controlled by remote control
 
 
 
-|--|--|working unit|sensing unit|basement unit|
+|--|--|working unit|locomotory unit|basement unit|
 |--|--|------------|------------|-------------|
 |sensing unit|material|yes|no|no|
 ||energy|no|yes|no|
@@ -146,8 +150,15 @@
 ||spatial|yes|no|no|
 
 1.there is no transfer of material from sensing to working unit
+
 2.controlling of sensing is done by ir sensors
 
 
-|--|--|working unit|sensing unit|basement unit|
+|--|--|working unit|sensing unit|sensing unit|
 |--|--|------------|------------|-------------|
+|basement unit|material|no|no|no|
+||energy|no|no|no|
+||data|no|no|no|
+||spatial|yes|yes|yes|
+
+1.working is controlled by remote
