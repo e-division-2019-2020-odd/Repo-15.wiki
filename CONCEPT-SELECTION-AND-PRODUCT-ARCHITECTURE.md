@@ -136,7 +136,7 @@ COMPONENT HIERARCHY
 
 
 
-|--|--|working unit|sensing unit|basement unit|
+|--|--|working unit|locomotory|basement unit|
 |--|--|------------|------------|-------------|
 |Sensing unit|material|yes|no|no|
 ||Energy|no|yes|no|
@@ -147,5 +147,11 @@ COMPONENT HIERARCHY
 2.Controlling of sensing is done by IR sensors
 
 
-|--|--|Working unit|Sensing unit|Basement unit|
+|--|--|Working unit|locomotory|sensing unit|
 |--|--|------------|------------|-------------|
+|basement|material|no|no|no|
+||energy|no|no|no|
+||data|no|no|no|
+||spatial|yes|yes|yes|
+
+1.working and sensing is controlled by remote
