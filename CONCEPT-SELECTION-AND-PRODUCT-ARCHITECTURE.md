@@ -53,7 +53,7 @@ ACCORDING TO THE PUGH CHART ,DESIGN 3 SCORES THE HIGHEST AND IS BEST AMONG 4 DES
 ![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-09-27%20at%2013.20.45(1).jpeg)
 
 
-
+![legs](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/hs.jpeg)
 
 
 
