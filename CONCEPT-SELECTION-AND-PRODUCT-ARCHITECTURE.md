@@ -51,9 +51,10 @@
 # 4.SELECTED DESIGN
 according to the PUGH chart ,design 3 scores the highest and is the best among the 4 designs,design 1 is selected
 
+
 ![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-09-27%20at%2013.20.45(1).jpeg
 
-
+5.CLUSTERING OF SUB FUNCTIONS AND FUNCTIONS IN TO FUNCTION TREE
 
 
 
@@ -89,7 +90,7 @@ FUNCTIONAL STRUCTURE
 
 CLUSTERING OF ASSOCIATED FUNCTIONS AND SUB FUNCTIONS INTO MODULE
 
-https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/wob.jpeg
+
 
 COMPONENT HIRERACHY
 
