@@ -111,9 +111,43 @@
 
 
 
-|||locomotory unit|controlling unit|instruction unit|
-|||---------------|----------------|----------------|
+|--|--|locomotory unit|sensing unit|basement unit|
+|--|--|---------------|------------|-------------|
 |working unit|material|no|yes|no|
-||energy|yes|no|no|
+||energy|yes|yes|no|
 ||data|no|no|yes|
 ||spatial|yes|no|no|
+
+1.there is no transfer of material from launching to locomotory but there is transfer of energy 
+2.there is transfer of material from working unit to controlling unit
+3.there is no transfer of material from working to instruction unit
+
+
+
+
+|--|--|working unit|sensing unit|basement unit|
+|--|--|------------|------------|-------------|
+|locomotory unit|material|no|no|no|
+||energy|yes|yes|no|
+||data|no|no|yes|
+||spatial|yes|no|no|
+
+1.as there is battery in the basement there is no flow of energy from the basement to working unit and sensing unit
+2.launching unit should be moved in order to set the target so there is motion between the working and basement
+3.the movement is controlled by remote control
+
+
+
+|--|--|working unit|sensing unit|basement unit|
+|--|--|------------|------------|-------------|
+|sensing unit|material|yes|no|no|
+||energy|no|yes|no|
+||data|no|no|yes|
+||spatial|yes|no|no|
+
+1.there is no transfer of material from sensing to working unit
+2.controlling of sensing is done by ir sensors
+
+
+|--|--|working unit|sensing unit|basement unit|
+|--|--|------------|------------|-------------|
