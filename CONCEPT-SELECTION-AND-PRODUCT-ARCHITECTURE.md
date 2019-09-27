@@ -72,6 +72,7 @@
 # 6.IDENTIFIED LIST OF SUBSYSTEM
 
 |functions|sub functions|
+|---------|-------------|
 |remote control|selection of type of locomotion|
 |sensing mechanism|sense and check obstacles|
 |data monitoring|it can display battery remaining|
