@@ -111,3 +111,9 @@
 
 
 
+|||locomotory unit|controlling unit|instruction unit|
+|||---------------|----------------|----------------|
+|working unit|material|no|yes|no|
+||energy|yes|no|no|
+||data|no|no|yes|
+||spatial|yes|no|no|
