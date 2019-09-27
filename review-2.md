@@ -71,3 +71,5 @@ Design a walking bot it must have high battery life (time of usage) and should b
 
 
 
+DESIGN 1:
+![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/SAMEE.jpeg)
