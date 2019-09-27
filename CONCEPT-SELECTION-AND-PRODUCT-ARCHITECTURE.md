@@ -71,11 +71,11 @@
 
 # 6.IDENTIFIED LIST OF SUBSYSTEM
 
-|functions|sub functions|
+|Functions|Sub functions|
 |---------|-------------|
-|remote control|selection of type of locomotion|
-|sensing mechanism|sense and check obstacles|
-|data monitoring|it can display battery remaining|
+|Remote control|selection of type of locomotion|
+|Sensing mechanism|sense and check obstacles|
+|Data monitoring|it can display battery remaining|
 |on/off the bot|supply power to all electronic components|
 
 
@@ -113,41 +113,41 @@
 
 |--|--|locomotory unit|sensing unit|basement unit|
 |--|--|---------------|------------|-------------|
-|working unit|material|no|yes|no|
-||energy|yes|yes|no|
-||data|no|no|yes|
-||spatial|yes|no|no|
+|Working unit|material|no|yes|no|
+||Energy|yes|yes|no|
+||Data|no|no|yes|
+||Spatial|yes|no|no|
 
-1.there is no transfer of material from launching to locomotory but there is transfer of energy 
-2.there is transfer of material from working unit to controlling unit
-3.there is no transfer of material from working to instruction unit
+1.There is no transfer of material from launching to locomotory but there is transfer of energy 
+2.There is transfer of material from working unit to controlling unit
+3.There is no transfer of material from working to instruction unit
 
+
+
+
+|--|--|Working unit|Sensing unit|Basement unit|
+|--|--|------------|------------|-------------|
+|Locomotory unit|Material|no|no|no|
+||Energy|yes|yes|no|
+||Data|no|no|yes|
+||Spatial|yes|no|no|
+
+1.As there is battery in the basement there is no flow of energy from the basement to working unit and sensing unit
+2.Launching unit should be moved in order to set the target so there is motion between the working and basement
+3.The movement is controlled by remote control
 
 
 
 |--|--|working unit|sensing unit|basement unit|
 |--|--|------------|------------|-------------|
-|locomotory unit|material|no|no|no|
-||energy|yes|yes|no|
-||data|no|no|yes|
-||spatial|yes|no|no|
+|Sensing unit|material|yes|no|no|
+||Energy|no|yes|no|
+||Data|no|no|yes|
+||Spatial|yes|no|no|
 
-1.as there is battery in the basement there is no flow of energy from the basement to working unit and sensing unit
-2.launching unit should be moved in order to set the target so there is motion between the working and basement
-3.the movement is controlled by remote control
-
+1.There is no transfer of material from sensing to working unit
+2.Controlling of sensing is done by IR sensors
 
 
-|--|--|working unit|sensing unit|basement unit|
-|--|--|------------|------------|-------------|
-|sensing unit|material|yes|no|no|
-||energy|no|yes|no|
-||data|no|no|yes|
-||spatial|yes|no|no|
-
-1.there is no transfer of material from sensing to working unit
-2.controlling of sensing is done by ir sensors
-
-
-|--|--|working unit|sensing unit|basement unit|
+|--|--|Working unit|Sensing unit|Basement unit|
 |--|--|------------|------------|-------------|
