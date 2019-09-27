@@ -39,10 +39,10 @@
 ||Weight|Datum|
 ||Affordable|Datum|
 ||Safety|Datum|
-|3|Time usage|+9|its works through li-ion battery.|
-||Weight|+9|the whole structure is made in such a way that it has formations in it which makes the structure light weighted.|
+|3|Time usage|+9|Its works through li-ion battery.|
+||Weight|+9|The whole structure is made in such a way that it has formations in it which makes the structure light weighted.|
 ||Affordable|+7|
-||Safety|+6|the body has rugged armor coverings which is safety for the purpose of demonstration in labs.|  
+||Safety|+6|The body has rugged armor coverings which is safety for the purpose of demonstration in labs.|  
 |4|Time usage|
 ||Weight|
 ||Affordable|
