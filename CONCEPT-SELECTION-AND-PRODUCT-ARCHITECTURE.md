@@ -94,12 +94,17 @@ according to the PUGH chart ,design 3 scores the highest and is the best among t
 
 # 7.FUNCTIONAL TREE VS COMPONENT HIERARCHY
 
+FUNCTIONAL STRUCTURE
+
+
+https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/ft.jpeg
+
+CLUSTERING OF ASSOCIATED FUNCTIONS AND SUB FUNCTIONS INTO MODULE
 
 
 
 
-
-
+COMPONENT HIRERACHY
 
 
 
