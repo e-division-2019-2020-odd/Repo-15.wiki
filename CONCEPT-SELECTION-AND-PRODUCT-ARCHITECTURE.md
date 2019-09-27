@@ -154,7 +154,7 @@
 2.controlling of sensing is done by ir sensors
 
 
-|--|--|working unit|sensing unit|sensing unit|
+|--|--|working unit|locomotory unit|sensing unit|
 |--|--|------------|------------|-------------|
 |basement unit|material|no|no|no|
 ||energy|no|no|no|
