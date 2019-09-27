@@ -32,7 +32,7 @@
 |DESIGN IDEA NO|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |--------------|----------|-----------|-------------|
 |1|Time usage|+18|because it has lithium-ion battery.|
-||Weight|-8|
+||Weight|-8|Structure is made up of metal.|
 ||Affordable|0|
 ||Safety|-6|
 |2|Time usage|Datum|
