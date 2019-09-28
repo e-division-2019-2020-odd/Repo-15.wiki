@@ -36,17 +36,7 @@ Design a walking bot it must have high battery life (time of usage) and should b
 # WRITE THE GLASS BOX REPRESENTATION OF THE SYSTEM IN TERMS OF FUNCTIONAL BLOCKS (REQUIREMENTS IN THE WALKING BOT WITH RESPECT TO ACTION)
 
 
-01.Selection of type of locomotion=Jumping, walking, climbing, etc.
-
-02.Ruggedness and durability=Rugged body covering, which opposes bot from getting damaged. 
-
-03.Sensing and checking obstacle=If any obstacle, change the direction.
-
-04.Usage of servo and dc motors=Working of the bot with more efficiency.
-
-
- 
-
+![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/CAPTURE3.PNG)
 
 
 # MORPHOLOGICAL CHART
