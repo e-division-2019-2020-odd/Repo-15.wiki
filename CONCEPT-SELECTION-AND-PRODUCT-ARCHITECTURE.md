@@ -43,10 +43,10 @@
 ||Weight|+9|The whole structure is made in such a way that it has formations in it which makes the structure light weighted.|
 ||Affordable|+7|
 ||Safety|+6|The body has rugged armor coverings which is safety for the purpose of demonstration in labs.|  
-|4|Time usage|
-||Weight|
-||Affordable|
-||Safety|
+|4|Time usage|-9|
+||Weight|+8|
+||Affordable|-14|
+||Safety|0|
 
 # 4.SELECTED DESIGN
 ACCORDING TO THE PUGH CHART ,DESIGN 3 SCORES THE HIGHEST AND IS BEST AMONG 4 DESIGNS,DESIGN 3 IS SELECTED
