@@ -28,8 +28,8 @@ Design a walking bot it must have high battery life (time of usage) and should b
 
 
 # FUNCTION TREE:
-https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/FUNCTION%20TREE.docx
-![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/funt.jpeg)
+
+
 
 # WRITE THE GLASS BOX REPRESENTATION OF THE SYSTEM IN TERMS OF FUNCTIONAL BLOCKS (REQUIREMENTS IN THE WALKING BOT WITH RESPECT TO ACTION)
 
