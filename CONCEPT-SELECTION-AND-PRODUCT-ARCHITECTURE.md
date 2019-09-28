@@ -35,10 +35,10 @@
 ||Weight|-8|Structure is made up of metal.|
 ||Affordable|0|
 ||Safety|-6|
-|2|Time usage|Datum|
-||Weight|Datum|
-||Affordable|Datum|
-||Safety|Datum|
+|2|Time usage|Datum|datum|
+||Weight|Datum|datum|
+||Affordable|Datum|datum|
+||Safety|Datum|datum|
 |3|Time usage|+9|Its works through li-ion battery.|
 ||Weight|+9|The whole structure is made in such a way that it has formations in it which makes the structure light weighted.|
 ||Affordable|+7|
