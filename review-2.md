@@ -49,7 +49,7 @@ Design a walking bot it must have high battery life (time of usage) and should b
 
 
 
-MORPHOLOGICAL CHART
+# MORPHOLOGICAL CHART
 
 
 
