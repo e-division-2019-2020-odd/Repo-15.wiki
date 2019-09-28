@@ -62,8 +62,8 @@ ACCORDING TO THE PUGH CHART ,DESIGN 3 SCORES THE HIGHEST AND IS BEST AMONG 4 DES
 # 5.CLUSTERING OF SUB FUNCTIONS AND FUNCTIONS TO SUB SYSTEM IN FUNCTION TREE
 
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM9dIFE-dIJTiyAMGGKY9AUuuX1L9uK4DZU9f-_ihLlMiT-nsU)
 
-![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/wob.jpeg)
 
 
 
