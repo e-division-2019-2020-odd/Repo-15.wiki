@@ -136,7 +136,7 @@ COMPONENT HIERARCHY
 
 
 
-|--|--|working unit|locomotory|basement unit|
+|--|--|Working unit|locomotory|basement unit|
 |--|--|------------|------------|-------------|
 |Sensing unit|material|yes|no|no|
 ||Energy|no|yes|no|
@@ -149,9 +149,9 @@ COMPONENT HIERARCHY
 
 |--|--|Working unit|locomotory|sensing unit|
 |--|--|------------|------------|-------------|
-|basement|material|no|no|no|
-||energy|no|no|no|
-||data|no|no|no|
-||spatial|yes|yes|yes|
+|Basement|material|no|no|no|
+||Energy|no|no|no|
+||Data|no|no|no|
+||Spatial|yes|yes|yes|
 
-1.working and sensing is controlled by remote
+1.Working and sensing is controlled by remote
