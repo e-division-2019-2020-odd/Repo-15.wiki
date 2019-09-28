@@ -13,7 +13,7 @@ Design a walking bot it must have high battery life (time of usage) and should b
 
 #  BLACK BOX MODEL FOR WAKING BOT
 
-![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/BLACK%20BOX.docx)
+![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/CAPTURE2.PNG)
 
 
  # LIST THE FUNCTIONS OF THE WALKING BOT:
