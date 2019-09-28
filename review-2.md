@@ -20,9 +20,9 @@ Design a walking bot it must have high battery life (time of usage) and should b
 
 1. The bot should be controlled through programming.
 
-2. To sense the obstacles.
+2. It should sense the obstacles.
 
-3. Types of locomotion like walking, climbing.
+3. It should walk and climb.
  
 4. The bot should rotate and climb.
 
@@ -40,8 +40,6 @@ Design a walking bot it must have high battery life (time of usage) and should b
 
 
 # MORPHOLOGICAL CHART
-
-
 
 |FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |--------|------|------|------|------|
