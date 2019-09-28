@@ -61,7 +61,7 @@ DESIGN 2:
 
 DESIGN 3:
 ![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/pic3.jpeg)
-
+![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/pic3.1.jpeg)
 
 DESIGN 4:
 ![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/JAY.jpeg)
