@@ -44,7 +44,7 @@
 ||Affordable|+7|
 ||Safety|+6|The body has rugged armor coverings which is safety for the purpose of demonstration in labs.|  
 |4|Time usage|-9|
-||Weight|+8|
+||Weight|+8|because it has only two servo motor.|
 ||Affordable|-14|
 ||Safety|0|
 
