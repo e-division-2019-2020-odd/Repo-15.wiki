@@ -57,7 +57,7 @@ Design a walking bot it must have high battery life (time of usage) and should b
 |FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |--------|------|------|------|------|
 |1.REMOTE CONTROL![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUKpp5h0P2VLOuI8yPOvxGSttYrowlnv-eCSSPUGG8o4P-U9_1kA)|RADIO CONTROLhttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTELR8-CAifW-Te1gS11jCfUCk6mVeoRGAtlgykJCqex3PvQXvwQg|PROGRAMMING CONTROL![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmS5lkaqBCZmKC6h4sThdy9UpicitnnTbgvrPLy0mUKt0FXBZ0lA)|INFRARED CONTROL![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkVbN8XUYiZG16ar_CbjzPUfUiK8e-uvpEyBIkKzdXAxf_2fpABg)|voice control![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOKoJI-fmSGouBwFMA1snTsPeoyEmFXUSpyg1CscZm78VVFrbk7w)|
-|2.SENSING|TEMPERATURE|ACCELEROMETER|IR SENSORS|LIGHT SENSORS|
+|2.SENSING|TEMPERATURE![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQVSrDMUUhwQAo4cY9hxYR0DSr2jfWtdneYFXrZj4fgcqHkdURag)|ACCELEROMETER![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLkSOn9Io0l4WvM6rLmM9BWpVj_Mnn3n08SDQBHmLCEUyIMcUO-A)|IR SENSORS![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEptZ9E9edlTbGo4R4j3Fonz8x8QR03Ipg7gaG0KEi17rpHBJL)|LIGHT SENSORS![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzndqa17MaDw8Ob4SOnAQbzqq6wEtz7I6P4j-ZiY2Pg_fiCRAiFA)|
 |3.MOTORS|DC MOTOR|SERVO MOTORS|STEEPER MOTORS|ARDUNIO MOTOR |
 |4.DATA MONITORING|PROCESS MONITORING(INPUTS AND OUTPUTS)|COMPLIANE MONITORING(REQUIREMENTS)|CONTEXT MONITORING(OVERALL SETTING)|RESULT MONITORING(CHECKING)|
 
