@@ -86,7 +86,7 @@ ACCORDING TO THE PUGH CHART ,DESIGN 3 SCORES THE HIGHEST AND IS BEST AMONG 4 DES
 
 # 7.FUNCTIONAL TREE VS COMPONENT HIRARCY
 FUNCTIONAL TREE
-![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/ft.jpeg)
+![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/2)
 
 
 COMPONENT HIERARCHY
