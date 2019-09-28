@@ -12,6 +12,7 @@ Design a walking bot it must have high battery life (time of usage) and should b
 |Data|Type of locomotion(climb,rotate,walk)|The result of that locomotion|
 
 #  BLACK BOX MODEL FOR WAKING BOT
+![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/bb.jpeg)
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/BLACK%20BOX.docx)
  # LIST THE FUNCTIONS OF THE WALKING BOT:
