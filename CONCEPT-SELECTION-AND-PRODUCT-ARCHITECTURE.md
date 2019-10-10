@@ -111,9 +111,9 @@ COMPONENT HIERARCHY
 ||Data|no|no|yes|
 ||Spatial|yes|no|no|
 
-1.There is no transfer of material from launching to locomotory but there is transfer of energy 
-2.There is transfer of material from working unit to controlling unit
-3.There is no transfer of material from working to instruction unit
+1.There is no transfer of material from launching to locomotory but there is transfer of energy.
+2.There is transfer of material from working unit to controlling unit.
+3.There is no transfer of material from working to instruction unit.
 
 
 
@@ -125,9 +125,9 @@ COMPONENT HIERARCHY
 ||Data|no|no|yes|
 ||Spatial|yes|no|no|
 
-1.As there is battery in the basement there is no flow of energy from the basement to working unit and sensing unit
-2.Launching unit should be moved in order to set the target so there is motion between the working and basement
-3.The movement is controlled by remote control
+1.As there is battery in the basement there is no flow of energy from the basement to working unit and sensing unit.
+2.Launching unit should be moved in order to set the target so there is motion between the working and basement.
+3.The movement is controlled by remote control.
 
 
 
@@ -138,8 +138,8 @@ COMPONENT HIERARCHY
 ||Data|no|no|yes|
 ||Spatial|yes|no|no|
 
-1.There is no transfer of material from sensing to working unit
-2.Controlling of sensing is done by IR sensors
+1.There is no transfer of material from sensing to working unit.
+2.Controlling of sensing is done by IR sensors.
 
 
 |--|--|Working unit|locomotory|sensing unit|
@@ -148,5 +148,3 @@ COMPONENT HIERARCHY
 ||Energy|no|no|no|
 ||Data|no|no|no|
 ||Spatial|yes|yes|yes|
-
-1.Working and sensing is controlled by remote
