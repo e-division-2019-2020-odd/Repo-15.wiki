@@ -34,7 +34,7 @@
 |1|Time usage|+18|because it has lithium-ion battery.|
 ||Weight|-8|Structure is made up of metal.|
 ||Affordable|0|
-||Safety|-6|
+||Safety|-6|The body is not made up of rugged armour covering.
 |2|Time usage|Datum|datum|
 ||Weight|Datum|datum|
 ||Affordable|Datum|datum|
