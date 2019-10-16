@@ -17,3 +17,7 @@ BILL OF MATERIALS(BOM)
 |10|screw|button head|small|10|-|
 
 
+
+![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/flowchart.PNG)
+
+
