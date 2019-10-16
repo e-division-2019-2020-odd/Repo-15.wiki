@@ -1,4 +1,4 @@
-BILL OF MATERIALS(BOM)
+### BILL OF MATERIALS(BOM)
 
 
 
@@ -16,7 +16,7 @@ BILL OF MATERIALS(BOM)
 |9|charging port|USB type|samll|1|-|
 |10|screw|button head|small|10|-|
 
-
+### FLOW CHART
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/flowchart.PNG)
 
