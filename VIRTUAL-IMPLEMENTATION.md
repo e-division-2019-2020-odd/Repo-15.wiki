@@ -11,7 +11,7 @@
 |4|servo shield|L239D|to connect multiple dc motors|1|through pins|
 |5|heat sink|aluminium|to avoid heat|1|through wires|
 |6|PCB(printed circuit board)|to avoid wires|1|-|
-|7|battery|li ion|rechargeable|2|stiching|
+|7|battery|li ion|rechargeable|2|-|
 |8|battery indicator|LED|small,rechargeable|1|-|
 |9|charging port|USB type|samll|1|-|
 |10|screw|button head|small|10|-|
