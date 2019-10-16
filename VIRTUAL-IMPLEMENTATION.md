@@ -15,3 +15,5 @@ BILL OF MATERIALS(BOM)
 |8|battery indicator|LED|small,rechargeable|1|-|
 |9|charging port|USB type|samll|1|-|
 |10|screw|button head|small|10|-|
+
+
