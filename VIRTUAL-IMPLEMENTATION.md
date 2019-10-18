@@ -22,6 +22,28 @@
 
 
 
-Name:-Samee Khan
-Roll no:-509
-1]3d Model
+ ## Name:-Samee Khan
+
+ ## Roll no:-509
+
+### 1]3d Model
+
+
+
+
+
+
+
+
+
+
+![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/IMG_1915.JPG)
+
+## 4] Bill Of Materials
+
+
+|Sl.no|Part Name|Material With Which The Part Is Made|Description|Quantity|Fabrication|
+|----|---------|------------------------------------|-----------|--------|-----------|
+|1|Structure|Acrylic Sheet|5*5*5|1x6|Cutting or Bending|
+|2|Servo Motor|-||1x6|-|
+|3|screws|-|-|4x6|-|
