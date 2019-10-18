@@ -26,7 +26,7 @@
 
  ## Roll no:-509
 
-Subsystem:-Leg of the Bot
+ ## Subsystem:-Leg of the Bot
 
 ### 1]3d Model
 
