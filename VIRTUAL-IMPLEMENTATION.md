@@ -49,3 +49,22 @@
 |1|Structure|Acrylic Sheet|5*5*5|1x6|Cutting or Bending|
 |2|Servo Motor|-||1x6|-|
 |3|screws|-|-|4x6|-|
+
+
+Name-Hashim kazi
+
+Roll no-522
+
+Subsystem-Main body
+
+1)3d model
+
+
+
+WhatsApp Image 2019-10-19 at 7.18.30 PM.jpeg
+
+
+Bill of materials
+|Sl.no|Part name|Material used|Quantity|Fabrication|
+|1|structure|acrylic sheet|1*6|cutting or bending|
+|2|screws|-|2*5|-|
