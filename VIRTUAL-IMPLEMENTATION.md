@@ -62,8 +62,7 @@ Subsystem-Main body
 
 
 
-WhatsApp Image 2019-10-19 at 7.18.30 PM.jpeg
-
+![](WhatsApp Image 2019-10-19 at 7.18.30 PM.jpeg)
 
 Bill of materials
 
