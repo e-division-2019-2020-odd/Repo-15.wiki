@@ -67,7 +67,7 @@
 
 ### **Bill of materials**
 
-|### **Sl.no**|### **Part name|**### **Material used|**### **Quantity**|### **Fabrication**|
+|Sl.no|Part name|Material used|Quantity|Fabrication|
 |-----|---------|-------------|--------|-----------|
 |1|structure|acrylic sheet|1*6|cutting or bending|
 |2|screws|-|2*5|-|
