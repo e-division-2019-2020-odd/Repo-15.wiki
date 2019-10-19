@@ -62,7 +62,7 @@ Subsystem-Main body
 
 
 
-![](WhatsApp Image 2019-10-19 at 7.18.30 PM.jpeg)
+https://github.com/e-division-2019-2020-odd/Repo-15/commit/e81513b9c778ecdf977396c38dd7a438d07fe340
 
 Bill of materials
 
