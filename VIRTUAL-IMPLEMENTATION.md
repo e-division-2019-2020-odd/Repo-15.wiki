@@ -71,3 +71,6 @@
 |-----|---------|-------------|--------|-----------|
 |1|structure|acrylic sheet|1*6|cutting or bending|
 |2|screws|-|2*5|-|
+
+
+![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/IMG-20191019-WA0013.jpg)
