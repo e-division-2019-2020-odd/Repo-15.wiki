@@ -51,13 +51,13 @@
 |3|screws|-|-|4x6|-|
 
 
-Name-Hashim kazi
+### **Name**-Hashim kazi
 
-Roll no-522
+### **Roll no**-522
 
-Subsystem-Main body
+### **Subsystem**-Main body
 
-1)3d model
+### **1)3d model**
 
 
 
@@ -65,9 +65,9 @@ Subsystem-Main body
 ![WhatsApp Image 2019-10-19 at 7 18 30 PM](https://user-images.githubusercontent.com/54411953/67146434-ad740480-f2a8-11e9-9420-e080a135e9ee.jpeg)
 
 
-Bill of materials
+### **Bill of materials**
 
-|Sl.no|Part name|Material used|Quantity|Fabrication|
+|### **Sl.no**|### **Part name|**### **Material used|**### **Quantity**|### **Fabrication**|
 |-----|---------|-------------|--------|-----------|
 |1|structure|acrylic sheet|1*6|cutting or bending|
 |2|screws|-|2*5|-|
