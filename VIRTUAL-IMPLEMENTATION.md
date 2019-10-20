@@ -41,7 +41,8 @@
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/IMG_1915.JPG)
 
-3] Flow Chart
+## 3] Flow Chart
+![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/IMG_2084.PNG)
 
 ## 4] Bill Of Materials
 
