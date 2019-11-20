@@ -22,7 +22,7 @@
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfTpBYyS9BlpDy8pmUkdCe8NzpmRxXY16W9jCSVmE5umQ_x_9q&s)
 # 3D MODEL
-
+![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/INVEN.PNG)
 # BATTERY AND MOTOR SIZING
 ![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/BS%20MS.jpeg)
  ## Name:-Samee Khan
