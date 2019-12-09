@@ -25,7 +25,7 @@
 ![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/INVEN.PNG)
 # BATTERY AND MOTOR SIZING
 ![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/BS%20MS.jpeg)
- ## Name:-Samee Khan
+  ### Name:-Samee Khan
 
  ## Roll no:-509
 
@@ -55,6 +55,10 @@
 |1|Structure|Acrylic Sheet|5*5*5|1x6|Cutting or Bending|
 |2|Servo Motor|-||1x6|-|
 |3|screws|-|-|4x6|-|
+
+### 5] CIRCUIT DIAGRAM
+
+![](https://raw.githubusercontent.com/e-division-2019-2020-odd/Repo-15/master/WhatsApp%20Image%202019-12-09%20at%207.23.31%20AM.jpeg)
 
 
 ### **Name**-Hashim kazi
