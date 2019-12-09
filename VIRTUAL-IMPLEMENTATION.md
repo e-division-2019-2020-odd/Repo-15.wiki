@@ -70,6 +70,10 @@
 
 ![WhatsApp Image 2019-10-19 at 7 18 30 PM](https://user-images.githubusercontent.com/54411953/67146434-ad740480-f2a8-11e9-9420-e080a135e9ee.jpeg)
 
+### 2) CIRCUIT DIAGRAM
+
+![](https://github.com/e-division-2019-2020-odd/Repo-15/blob/master/Screenshot%20(16).png)
+
 
 ### **Bill of materials**
 
